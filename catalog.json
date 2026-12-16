@@ -417,7 +417,7 @@
    "emoji": "🏪",
    "desc": "Lo store personale online delle app di MAX, con link scaricabile anche per le app installate.",
    "size": 66345,
-   "sha256": "dd2f05b4d082f6ce8c66adef6fea86c91ff2dca8873e88f1388d290faf34f156",
+   "sha256": "6615576bb38add1600d4debb384a398a5dd5646e71cf577d6c3d2cea5380e658",
    "parts": [
     "apps/storemax.apk.b64"
    ],
