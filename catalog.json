@@ -377,6 +377,21 @@
    "file": "radiomx2.apk"
   },
   {
+   "name": "SPESA MAX",
+   "pkg": "it.max.spesamax",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Casa e Auto",
+   "emoji": "🛒",
+   "desc": "Lista della spesa con voce, categorie e totale.",
+   "size": 45865,
+   "sha256": "78339c86d0e8b3c06b22e2c1b7a40e0a000f76a788d8b3621876b82651b12873",
+   "parts": [
+    "apps/spesa-max.apk.b64"
+   ],
+   "file": "spesa-max.apk"
+  },
+  {
    "name": "Stazione Meteo",
    "pkg": "it.harry.stazionemeteo",
    "version": "0.1",
