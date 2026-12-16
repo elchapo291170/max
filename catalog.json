@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-16T10:00:33.183032+00:00",
+ "updated": "2026-12-16",
  "apps": [
   {
    "name": "Album Foto",
@@ -131,15 +131,15 @@
    "file": "calcolatrice.apk"
   },
   {
-   "name": "FEDELTÀ MAX 3D.1",
+   "name": "FEDELTÀ MAX 3D.2",
    "pkg": "it.max.fedeltamax",
-   "version": "3D.1",
-   "versionCode": 3,
+   "version": "3D.2",
+   "versionCode": 4,
    "cat": "Utilità",
    "emoji": "🎡",
-   "desc": "Carte fedeltà su ruota 3D, barcode scanner live senza scatto foto, inserimento manuale, codice grande alla cassa.",
-   "size": 590633,
-   "sha256": "cf2f9227ecea90af8a0139be894ed8c88d93f79109184b46acec1640dff70411",
+   "desc": "Carte fedeltà su ruota 3D, catalogo Italia 234 nomi per tipologia in ordine alfabetico con ricerca e aggiornamento automatico, barcode scanner live, inserimento manuale, codice grande alla cassa.",
+   "size": 611113,
+   "sha256": "c964d3401e1dcdc2a392035295f457d0023b42e16a86642f8f7b3b8c767da644",
    "parts": [
     "apps/fedelta-max.apk.b64"
    ],

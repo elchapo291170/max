@@ -1,0 +1,1022 @@
+{
+ "updated": "2026-12-16",
+ "source": "Catalogo FEDELTÀ MAX, nomi programmi/negozi Italia",
+ "categories": [
+  {
+   "name": "Altro",
+   "items": [
+    {
+     "name": "Enel",
+     "program": "Enel Reward"
+    },
+    {
+     "name": "Lottomatica",
+     "program": ""
+    },
+    {
+     "name": "Mooney",
+     "program": ""
+    },
+    {
+     "name": "PAYBACK",
+     "program": ""
+    },
+    {
+     "name": "Plenitude",
+     "program": "Eni Plenitude"
+    },
+    {
+     "name": "Poste Italiane",
+     "program": ""
+    },
+    {
+     "name": "Sisal",
+     "program": ""
+    },
+    {
+     "name": "TIM",
+     "program": "TIM Party"
+    },
+    {
+     "name": "Vodafone",
+     "program": "Happy Vodafone"
+    },
+    {
+     "name": "WindTre",
+     "program": "WindTre Reward"
+    }
+   ]
+  },
+  {
+   "name": "Animali",
+   "items": [
+    {
+     "name": "Animalia",
+     "program": ""
+    },
+    {
+     "name": "Arcaplanet",
+     "program": "Arcacard"
+    },
+    {
+     "name": "Isola dei Tesori",
+     "program": ""
+    },
+    {
+     "name": "Maxi Zoo",
+     "program": "Maxi Zoo Friends"
+    },
+    {
+     "name": "Petmark",
+     "program": ""
+    },
+    {
+     "name": "Zooplus",
+     "program": "Punti Zooplus"
+    }
+   ]
+  },
+  {
+   "name": "Bambini",
+   "items": [
+    {
+     "name": "Bimbo Store",
+     "program": ""
+    },
+    {
+     "name": "Chicco",
+     "program": "Baby Card Chicco"
+    },
+    {
+     "name": "IDEXE'",
+     "program": ""
+    },
+    {
+     "name": "LEGO",
+     "program": "LEGO Insiders"
+    },
+    {
+     "name": "Prenatal",
+     "program": ""
+    },
+    {
+     "name": "Toys Center",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Bellezza e farmacia",
+   "items": [
+    {
+     "name": "Acqua & Sapone",
+     "program": "Club Bolle"
+    },
+    {
+     "name": "Apoteca Natura",
+     "program": ""
+    },
+    {
+     "name": "BENU Farmacia",
+     "program": ""
+    },
+    {
+     "name": "Bottega Verde",
+     "program": ""
+    },
+    {
+     "name": "Douglas",
+     "program": "Douglas Beauty Card"
+    },
+    {
+     "name": "Dr. Max",
+     "program": ""
+    },
+    {
+     "name": "Erbolario",
+     "program": ""
+    },
+    {
+     "name": "Ethos Profumerie",
+     "program": ""
+    },
+    {
+     "name": "Idea Bellezza",
+     "program": ""
+    },
+    {
+     "name": "KIKO Milano",
+     "program": "KIKO Kisses"
+    },
+    {
+     "name": "L'Occitane",
+     "program": ""
+    },
+    {
+     "name": "La Gardenia",
+     "program": ""
+    },
+    {
+     "name": "Lloyds Farmacia",
+     "program": ""
+    },
+    {
+     "name": "MAC Cosmetics",
+     "program": "MAC Lover"
+    },
+    {
+     "name": "Marionnaud",
+     "program": ""
+    },
+    {
+     "name": "Pinalli",
+     "program": ""
+    },
+    {
+     "name": "Rituals",
+     "program": "My Rituals"
+    },
+    {
+     "name": "Sephora",
+     "program": "Beauty Pass"
+    },
+    {
+     "name": "The Body Shop",
+     "program": "Love Your Body Club"
+    },
+    {
+     "name": "Tigotà",
+     "program": "FideliTí Club"
+    },
+    {
+     "name": "WYCON Cosmetics",
+     "program": ""
+    },
+    {
+     "name": "Yves Rocher",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Carburante",
+   "items": [
+    {
+     "name": "API",
+     "program": ""
+    },
+    {
+     "name": "Beyfin",
+     "program": ""
+    },
+    {
+     "name": "Eni",
+     "program": "Eni Live"
+    },
+    {
+     "name": "Esso",
+     "program": ""
+    },
+    {
+     "name": "IP",
+     "program": "IP Plus"
+    },
+    {
+     "name": "Keropetrol",
+     "program": ""
+    },
+    {
+     "name": "Q8",
+     "program": "PAYBACK"
+    },
+    {
+     "name": "Shell",
+     "program": "Shell ClubSmart"
+    },
+    {
+     "name": "Tamoil",
+     "program": ""
+    },
+    {
+     "name": "TotalEnergies",
+     "program": ""
+    },
+    {
+     "name": "Vega Carburanti",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Casa e fai-da-te",
+   "items": [
+    {
+     "name": "Arredissima",
+     "program": ""
+    },
+    {
+     "name": "Brico Io",
+     "program": ""
+    },
+    {
+     "name": "Bricofer",
+     "program": ""
+    },
+    {
+     "name": "Chateau d'Ax",
+     "program": ""
+    },
+    {
+     "name": "Gran Casa",
+     "program": ""
+    },
+    {
+     "name": "Happy Casa",
+     "program": ""
+    },
+    {
+     "name": "IKEA",
+     "program": "IKEA Family"
+    },
+    {
+     "name": "JYSK",
+     "program": ""
+    },
+    {
+     "name": "Kasanova",
+     "program": ""
+    },
+    {
+     "name": "Leroy Merlin",
+     "program": "Leroy Merlin Club"
+    },
+    {
+     "name": "Maisons du Monde",
+     "program": ""
+    },
+    {
+     "name": "Mondo Convenienza",
+     "program": ""
+    },
+    {
+     "name": "Natuzzi",
+     "program": ""
+    },
+    {
+     "name": "OBI",
+     "program": ""
+    },
+    {
+     "name": "Poltronesofà",
+     "program": ""
+    },
+    {
+     "name": "Risparmio Casa",
+     "program": "Risparmio Insieme"
+    },
+    {
+     "name": "Scavolini",
+     "program": ""
+    },
+    {
+     "name": "Self",
+     "program": ""
+    },
+    {
+     "name": "Tecnomat",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Cinema",
+   "items": [
+    {
+     "name": "CinemaCity",
+     "program": ""
+    },
+    {
+     "name": "Notorious Cinemas",
+     "program": ""
+    },
+    {
+     "name": "The Space Cinema",
+     "program": "The Space Card"
+    },
+    {
+     "name": "UCI Cinemas",
+     "program": "UCI Card"
+    }
+   ]
+  },
+  {
+   "name": "Elettronica",
+   "items": [
+    {
+     "name": "Comet",
+     "program": ""
+    },
+    {
+     "name": "Euronics",
+     "program": ""
+    },
+    {
+     "name": "Expert",
+     "program": ""
+    },
+    {
+     "name": "MediaWorld",
+     "program": "MediaWorld Club"
+    },
+    {
+     "name": "Samsung",
+     "program": "Samsung Members"
+    },
+    {
+     "name": "Trony",
+     "program": ""
+    },
+    {
+     "name": "Unieuro",
+     "program": "Unieuro Club"
+    },
+    {
+     "name": "Xiaomi",
+     "program": "Mi Points"
+    }
+   ]
+  },
+  {
+   "name": "Gioiellerie",
+   "items": [
+    {
+     "name": "Bluespirit",
+     "program": ""
+    },
+    {
+     "name": "Breil",
+     "program": ""
+    },
+    {
+     "name": "Brosway",
+     "program": ""
+    },
+    {
+     "name": "Comete Gioielli",
+     "program": ""
+    },
+    {
+     "name": "Morellato",
+     "program": ""
+    },
+    {
+     "name": "Nomination",
+     "program": ""
+    },
+    {
+     "name": "Pandora",
+     "program": "Club Pandora"
+    },
+    {
+     "name": "Recarlo",
+     "program": ""
+    },
+    {
+     "name": "Stroili Oro",
+     "program": ""
+    },
+    {
+     "name": "Swarovski",
+     "program": "Swarovski Club"
+    },
+    {
+     "name": "UnoAErre",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Librerie",
+   "items": [
+    {
+     "name": "Feltrinelli",
+     "program": "Carta Effe"
+    },
+    {
+     "name": "Giunti al Punto",
+     "program": ""
+    },
+    {
+     "name": "Hoepli",
+     "program": ""
+    },
+    {
+     "name": "Libraccio",
+     "program": ""
+    },
+    {
+     "name": "Librerie Coop",
+     "program": ""
+    },
+    {
+     "name": "Mondadori",
+     "program": "PAYBACK"
+    },
+    {
+     "name": "Ubik",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Moda e scarpe",
+   "items": [
+    {
+     "name": "Accessorize",
+     "program": ""
+    },
+    {
+     "name": "adidas",
+     "program": "adiClub"
+    },
+    {
+     "name": "AW LAB",
+     "program": ""
+    },
+    {
+     "name": "Bata",
+     "program": "Bata Club"
+    },
+    {
+     "name": "Benetton",
+     "program": ""
+    },
+    {
+     "name": "Bershka",
+     "program": ""
+    },
+    {
+     "name": "Calzedonia",
+     "program": "Calzedonia Lover"
+    },
+    {
+     "name": "Carpisa",
+     "program": ""
+    },
+    {
+     "name": "Coin",
+     "program": "Coincard"
+    },
+    {
+     "name": "Geox",
+     "program": "Benefeet"
+    },
+    {
+     "name": "Goldenpoint",
+     "program": ""
+    },
+    {
+     "name": "H&M",
+     "program": "H&M Member"
+    },
+    {
+     "name": "Intimissimi",
+     "program": "My Intimissimi"
+    },
+    {
+     "name": "Kiabi",
+     "program": ""
+    },
+    {
+     "name": "Liu Jo",
+     "program": ""
+    },
+    {
+     "name": "Mango",
+     "program": "Mango Likes You"
+    },
+    {
+     "name": "Massimo Dutti",
+     "program": ""
+    },
+    {
+     "name": "Motivi",
+     "program": ""
+    },
+    {
+     "name": "New Balance",
+     "program": "myNB"
+    },
+    {
+     "name": "Nike",
+     "program": "Nike Membership"
+    },
+    {
+     "name": "Original Marines",
+     "program": ""
+    },
+    {
+     "name": "OVS",
+     "program": "OVSFriends"
+    },
+    {
+     "name": "Pinko",
+     "program": ""
+    },
+    {
+     "name": "Pittarosso",
+     "program": ""
+    },
+    {
+     "name": "Pull&Bear",
+     "program": ""
+    },
+    {
+     "name": "Rinascente",
+     "program": "Rinascentecard"
+    },
+    {
+     "name": "Scarpe&Scarpe",
+     "program": ""
+    },
+    {
+     "name": "Skechers",
+     "program": "Skechers Plus"
+    },
+    {
+     "name": "Snipes",
+     "program": ""
+    },
+    {
+     "name": "Stradivarius",
+     "program": ""
+    },
+    {
+     "name": "Terranova",
+     "program": "WE Card"
+    },
+    {
+     "name": "Tezenis",
+     "program": ""
+    },
+    {
+     "name": "Yamamay",
+     "program": ""
+    },
+    {
+     "name": "Zara",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Ottica",
+   "items": [
+    {
+     "name": "Fielmann",
+     "program": ""
+    },
+    {
+     "name": "GrandVision",
+     "program": "PAYBACK"
+    },
+    {
+     "name": "Nau!",
+     "program": ""
+    },
+    {
+     "name": "Ottica Avanzi",
+     "program": ""
+    },
+    {
+     "name": "Salmoiraghi & Viganò",
+     "program": ""
+    },
+    {
+     "name": "Vision Ottica",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Ristorazione",
+   "items": [
+    {
+     "name": "Alice Pizza",
+     "program": ""
+    },
+    {
+     "name": "Autogrill",
+     "program": "My Autogrill"
+    },
+    {
+     "name": "Burger King",
+     "program": ""
+    },
+    {
+     "name": "Caffè Vergnano",
+     "program": ""
+    },
+    {
+     "name": "Domino's Pizza",
+     "program": ""
+    },
+    {
+     "name": "Fratelli La Bufala",
+     "program": ""
+    },
+    {
+     "name": "Grom",
+     "program": ""
+    },
+    {
+     "name": "I Love Poke",
+     "program": ""
+    },
+    {
+     "name": "KFC",
+     "program": ""
+    },
+    {
+     "name": "Lindt",
+     "program": ""
+    },
+    {
+     "name": "McDonald's",
+     "program": "MyM"
+    },
+    {
+     "name": "Old Wild West",
+     "program": ""
+    },
+    {
+     "name": "Poke House",
+     "program": ""
+    },
+    {
+     "name": "Roadhouse Grill",
+     "program": ""
+    },
+    {
+     "name": "Rossopomodoro",
+     "program": ""
+    },
+    {
+     "name": "Starbucks",
+     "program": "Starbucks Rewards"
+    },
+    {
+     "name": "Temakinho",
+     "program": ""
+    },
+    {
+     "name": "Venchi",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "items": [
+    {
+     "name": "Cisalfa Sport",
+     "program": ""
+    },
+    {
+     "name": "Decathlon",
+     "program": "Carta Decathlon"
+    },
+    {
+     "name": "DF Sport Specialist",
+     "program": ""
+    },
+    {
+     "name": "Foot Locker",
+     "program": "FLX Rewards"
+    },
+    {
+     "name": "Intersport",
+     "program": ""
+    },
+    {
+     "name": "JD Sports",
+     "program": ""
+    },
+    {
+     "name": "Maxi Sport",
+     "program": ""
+    },
+    {
+     "name": "Sportler",
+     "program": ""
+    },
+    {
+     "name": "Universo Sport",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Supermercato",
+   "items": [
+    {
+     "name": "Alì Supermercati",
+     "program": ""
+    },
+    {
+     "name": "Basko",
+     "program": ""
+    },
+    {
+     "name": "Bennet",
+     "program": "Bennet Club"
+    },
+    {
+     "name": "Carrefour",
+     "program": "SpesAmica PAYBACK"
+    },
+    {
+     "name": "Conad",
+     "program": "Carta Insieme"
+    },
+    {
+     "name": "Coop",
+     "program": "Carta Socio Coop"
+    },
+    {
+     "name": "Crai",
+     "program": "Carta Più Crai"
+    },
+    {
+     "name": "Decò",
+     "program": ""
+    },
+    {
+     "name": "Despar",
+     "program": ""
+    },
+    {
+     "name": "Dok Supermercati",
+     "program": ""
+    },
+    {
+     "name": "Ekom",
+     "program": ""
+    },
+    {
+     "name": "Esselunga",
+     "program": "Fìdaty Card"
+    },
+    {
+     "name": "Eurospar",
+     "program": ""
+    },
+    {
+     "name": "Eurospin",
+     "program": ""
+    },
+    {
+     "name": "Famila",
+     "program": ""
+    },
+    {
+     "name": "Gulliver",
+     "program": ""
+    },
+    {
+     "name": "Il Gigante",
+     "program": ""
+    },
+    {
+     "name": "Interspar",
+     "program": ""
+    },
+    {
+     "name": "Iper",
+     "program": "Carta Vantaggi"
+    },
+    {
+     "name": "Iperal",
+     "program": "CartAmica"
+    },
+    {
+     "name": "Lidl",
+     "program": "Lidl Plus"
+    },
+    {
+     "name": "MD",
+     "program": "Buona Spesa Card"
+    },
+    {
+     "name": "Megamark",
+     "program": ""
+    },
+    {
+     "name": "NaturaSì",
+     "program": ""
+    },
+    {
+     "name": "Pam",
+     "program": "Carta Per Te"
+    },
+    {
+     "name": "Panorama",
+     "program": ""
+    },
+    {
+     "name": "Penny Market",
+     "program": "PENNYCard"
+    },
+    {
+     "name": "Prix Quality",
+     "program": ""
+    },
+    {
+     "name": "Sigma",
+     "program": "Premiaty Sigma Card"
+    },
+    {
+     "name": "Sole 365",
+     "program": ""
+    },
+    {
+     "name": "Tigre",
+     "program": ""
+    },
+    {
+     "name": "Todis",
+     "program": ""
+    },
+    {
+     "name": "Tosano",
+     "program": ""
+    },
+    {
+     "name": "Unes",
+     "program": "VG Club"
+    },
+    {
+     "name": "VéGé",
+     "program": ""
+    }
+   ]
+  },
+  {
+   "name": "Viaggi e hotel",
+   "items": [
+    {
+     "name": "Accor",
+     "program": "ALL Accor Live Limitless"
+    },
+    {
+     "name": "Air France / KLM",
+     "program": "Flying Blue"
+    },
+    {
+     "name": "Avis",
+     "program": "Avis Preferred"
+    },
+    {
+     "name": "Best Western",
+     "program": "Best Western Rewards"
+    },
+    {
+     "name": "Booking.com",
+     "program": "Genius"
+    },
+    {
+     "name": "Costa Crociere",
+     "program": "CostaClub"
+    },
+    {
+     "name": "Emirates",
+     "program": "Skywards"
+    },
+    {
+     "name": "Europcar",
+     "program": "Europcar Privilege"
+    },
+    {
+     "name": "Expedia",
+     "program": "One Key"
+    },
+    {
+     "name": "FlixBus",
+     "program": ""
+    },
+    {
+     "name": "Hertz",
+     "program": "Hertz Gold Plus Rewards"
+    },
+    {
+     "name": "Hilton",
+     "program": "Hilton Honors"
+    },
+    {
+     "name": "Hotels.com",
+     "program": "One Key"
+    },
+    {
+     "name": "IHG Hotels",
+     "program": "IHG One Rewards"
+    },
+    {
+     "name": "ITA Airways",
+     "program": "Volare"
+    },
+    {
+     "name": "Italo",
+     "program": "Italo Più"
+    },
+    {
+     "name": "Lufthansa",
+     "program": "Miles & More"
+    },
+    {
+     "name": "Marriott",
+     "program": "Marriott Bonvoy"
+    },
+    {
+     "name": "Meliá",
+     "program": "MeliáRewards"
+    },
+    {
+     "name": "MSC Crociere",
+     "program": "MSC Voyagers Club"
+    },
+    {
+     "name": "NH Hotels",
+     "program": "NH Discovery"
+    },
+    {
+     "name": "Qatar Airways",
+     "program": "Privilege Club"
+    },
+    {
+     "name": "Radisson",
+     "program": "Radisson Rewards"
+    },
+    {
+     "name": "Sixt",
+     "program": ""
+    },
+    {
+     "name": "Telepass",
+     "program": ""
+    },
+    {
+     "name": "Trenitalia",
+     "program": "CartaFRECCIA"
+    },
+    {
+     "name": "Turkish Airlines",
+     "program": "Miles&Smiles"
+    },
+    {
+     "name": "Wyndham",
+     "program": "Wyndham Rewards"
+    }
+   ]
+  }
+ ]
+}
