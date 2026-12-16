@@ -131,15 +131,15 @@
    "file": "calcolatrice.apk"
   },
   {
-   "name": "CARTE FEDELTÀ 3D",
+   "name": "CARTE FEDELTÀ 3D.1",
    "pkg": "it.max.fedeltamax",
-   "version": "3D",
-   "versionCode": 6,
+   "version": "3D.1",
+   "versionCode": 7,
    "cat": "Utilità",
    "emoji": "🎡",
-   "desc": "Carte fedeltà su ruota 3D, catalogo Italia per tipologia a tendina: tocca la tipologia e si aprono i nomi in ordine alfabetico, ricerca e aggiornamento automatico, barcode scanner live, inserimento manuale, codice grande alla cassa.",
-   "size": 607017,
-   "sha256": "903510851f04bf485bd719946e7b82b7c9ec450c1979022676779e601974ed97",
+   "desc": "Carte fedeltà su ruota 3D, catalogo Italia per tipologia a tendina con nomi A-Z, barcode scanner live corretto, inserimento manuale, codice grande alla cassa.",
+   "size": 611113,
+   "sha256": "9946c7d912056574f883276b5c02a1526a2768737ecf4df526f6f806152dae7d",
    "parts": [
     "apps/carte-fedelta.apk.b64"
    ],
