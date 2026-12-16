@@ -1,536 +1,551 @@
 {
-  "store": "STOREMAX",
-  "owner": "MAX",
-  "updated": "2026-12-16T09:17:23.298099+00:00",
-  "apps": [
-    {
-      "name": "Album Foto",
-      "pkg": "it.harry.album",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "Utilità",
-      "emoji": "📷",
-      "desc": "Album foto tipo libro.",
-      "size": 58153,
-      "sha256": "aa4f09f4d8df41b516ed93f1dbffbf929fca596ebb16076eee800bcddacabc35",
-      "parts": [
-        "apps/album-foto.apk.b64"
-      ],
-      "file": "album-foto.apk"
-    },
-    {
-      "name": "ANTIVIRUS MAX",
-      "pkg": "it.max.antivirusmax",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Utilità",
-      "emoji": "🛡",
-      "desc": "Scansione app, permessi pericolosi e segnali di rischio.",
-      "size": 41769,
-      "sha256": "9974243048fe6638b11e430d20a7ae4944d61ee4b23909d488c211659ec73ac4",
-      "parts": [
-        "apps/antivirus-max.apk.b64"
-      ],
-      "file": "antivirus-max.apk"
-    },
-    {
-      "name": "AUTOMAX Tablet",
-      "pkg": "it.harry.automax.tablet",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Casa e Auto",
-      "emoji": "🚗",
-      "desc": "Cruscotto tablet con le app del telefono.",
-      "size": 58153,
-      "sha256": "4397c8fe2d01afe09fae684c7309b79e5cf2f55c0cae0ae8363300678fac9078",
-      "parts": [
-        "apps/automax-tablet.apk.b64"
-      ],
-      "file": "automax-tablet.apk"
-    },
-    {
-      "name": "AUTOMAX Telefono",
-      "pkg": "it.harry.automax.phone",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Casa e Auto",
-      "emoji": "📱",
-      "desc": "Trasmette le app del telefono al tablet via Bluetooth.",
-      "size": 50107,
-      "sha256": "0202e8809c6e5375859966143a2528e779c220667a7e9d10c895bfefaa49a5ab",
-      "parts": [
-        "apps/automax-telefono.apk.b64"
-      ],
-      "file": "automax-telefono.apk"
-    },
-    {
-      "name": "Barcode Schede",
-      "pkg": "it.harry.barcodeschede",
-      "version": "1.5",
-      "versionCode": 6,
-      "cat": "Lavoro",
-      "emoji": "🏷",
-      "desc": "Scanner schede con compilazione automatica.",
-      "size": 16995855,
-      "sha256": "abb66285904131aa731f3b14144be3ba55693f3ceac1d358b7976e1e9aef7d8c",
-      "parts": [
-        "apps/barcode-schede.apk.part1.b64",
-        "apps/barcode-schede.apk.part2.b64",
-        "apps/barcode-schede.apk.part3.b64",
-        "apps/barcode-schede.apk.part4.b64",
-        "apps/barcode-schede.apk.part5.b64",
-        "apps/barcode-schede.apk.part6.b64"
-      ],
-      "file": "barcode-schede.apk"
-    },
-    {
-      "name": "BOX2",
-      "pkg": "it.harry.iptvmax.box",
-      "version": "2.0",
-      "versionCode": 11,
-      "cat": "TV e Video",
-      "emoji": "📦",
-      "desc": "Versione Android Box con telecomando e MAC.",
-      "size": 6880722,
-      "sha256": "cc9959f255527b246960cb2bb114d77a66da417275b0f99204223f98b1e5e810",
-      "parts": [
-        "apps/box2.apk.part1.b64",
-        "apps/box2.apk.part2.b64",
-        "apps/box2.apk.part3.b64"
-      ],
-      "file": "box2.apk"
-    },
-    {
-      "name": "BUSTA PAGA",
-      "pkg": "it.harry.bustapaga",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Lavoro",
-      "emoji": "🧾",
-      "desc": "Calcolo busta paga stimata.",
-      "size": 58153,
-      "sha256": "e99323f064ae77f71006758008a7112ce4b4a7c8f989828adef9ceffc7e30392",
-      "parts": [
-        "apps/busta-paga.apk.b64"
-      ],
-      "file": "busta-paga.apk"
-    },
-    {
-      "name": "CALCOLATRICE",
-      "pkg": "it.harry.calcolatrice",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Utilità",
-      "emoji": "🧮",
-      "desc": "Calcolatrice completa stile lavagna.",
-      "size": 74537,
-      "sha256": "6c286fc8097daf3acc865936d82e84b05f1fff6d4b22eb23f480a04716eaad5d",
-      "parts": [
-        "apps/calcolatrice.apk.b64"
-      ],
-      "file": "calcolatrice.apk"
-    },
-    {
-      "name": "Film di Totò",
-      "pkg": "it.harry.toto",
-      "version": "1.6",
-      "versionCode": 7,
-      "cat": "TV e Video",
-      "emoji": "🎩",
-      "desc": "Filmografia di Totò.",
-      "size": 86895,
-      "sha256": "6a0c74a1d1d56264d9cd2a0b8ba7037889ccde46167a267907fa3ddb9c1dfad1",
-      "parts": [
-        "apps/film-di-toto.apk.b64"
-      ],
-      "file": "film-di-toto.apk"
-    },
-    {
-      "name": "FLUX MIA",
-      "pkg": "it.harry.fluxmia",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "TV e Video",
-      "emoji": "🍿",
-      "desc": "Vetrina film e serie legali.",
-      "size": 6782346,
-      "sha256": "28dfbc638ec380e02f72f30a1d635530bfe6ca09ba1e596e3d53c62d9544de4d",
-      "parts": [
-        "apps/flux-mia.apk.part1.b64",
-        "apps/flux-mia.apk.part2.b64",
-        "apps/flux-mia.apk.part3.b64"
-      ],
-      "file": "flux-mia.apk"
-    },
-    {
-      "name": "Guida MAX",
-      "pkg": "it.harry.serietv",
-      "version": "2.0",
-      "versionCode": 11,
-      "cat": "TV e Video",
-      "emoji": "🗓",
-      "desc": "Guida TV e serie in uscita in Italia.",
-      "size": 132803,
-      "sha256": "e3e80bf6c98480a13213992dcb689cb953b32daec80acb4185d36fd5dfd07da8",
-      "parts": [
-        "apps/guida-max.apk.b64"
-      ],
-      "file": "guida-max.apk"
-    },
-    {
-      "name": "I MIEI SITI",
-      "pkg": "it.harry.mieisiti",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Utilità",
-      "emoji": "🌐",
-      "desc": "I tuoi siti con pulsanti in home.",
-      "size": 54057,
-      "sha256": "13a1f3a9aabfaf58aadf0b29d999c293e94317ed844deaca884a5f325e9c0dad",
-      "parts": [
-        "apps/i-miei-siti.apk.b64"
-      ],
-      "file": "i-miei-siti.apk"
-    },
-    {
-      "name": "IPTV MAX",
-      "pkg": "it.harry.iptvmax",
-      "version": "1.9",
-      "versionCode": 10,
-      "cat": "TV e Video",
-      "emoji": "▶️",
-      "desc": "Player per la tua lista legale, Film e Serie TV.",
-      "size": 6847882,
-      "sha256": "8cc2aab4a639b3af0cdf7690a0f5dc2fca4a46862636ad3d8afa6715abe0d2f9",
-      "parts": [
-        "apps/iptv-max.apk.part1.b64",
-        "apps/iptv-max.apk.part2.b64",
-        "apps/iptv-max.apk.part3.b64"
-      ],
-      "file": "iptv-max.apk"
-    },
-    {
-      "name": "LAVORO MAX",
-      "pkg": "it.max.lavoromax",
-      "version": "1.3",
-      "versionCode": 4,
-      "cat": "Lavoro",
-      "emoji": "🕐",
-      "desc": "Cartellino timbrature, straordinario e sabati.",
-      "size": 62249,
-      "sha256": "1fe57f58cd89cd855cc779b916aced563b0ac5f797b967f028dfa3d6b2ca7bfc",
-      "parts": [
-        "apps/lavoro-max.apk.b64"
-      ],
-      "file": "lavoro-max.apk"
-    },
-    {
-      "name": "Link Player",
-      "pkg": "it.harry.linkplayer",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "TV e Video",
-      "emoji": "🔗",
-      "desc": "Riproduce i tuoi link salvati.",
-      "size": 6753674,
-      "sha256": "5ea41316e71bf64735baf1ec0dff749849c9e5567a419a63408471769b9fe8da",
-      "parts": [
-        "apps/link-player.apk.part1.b64",
-        "apps/link-player.apk.part2.b64",
-        "apps/link-player.apk.part3.b64"
-      ],
-      "file": "link-player.apk"
-    },
-    {
-      "name": "Lista Spesa",
-      "pkg": "it.harry.listaspesa",
-      "version": "1.4",
-      "versionCode": 5,
-      "cat": "Casa e Auto",
-      "emoji": "🛒",
-      "desc": "Lista della spesa con voce.",
-      "size": 104056,
-      "sha256": "6981f320e8c60cf2481d5892e9352bd7b3d51b552d3409362e1f58e77193935a",
-      "parts": [
-        "apps/lista-spesa.apk.b64"
-      ],
-      "file": "lista-spesa.apk"
-    },
-    {
-      "name": "Manutenzione Auto",
-      "pkg": "it.harry.auto",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "Casa e Auto",
-      "emoji": "🔧",
-      "desc": "Interventi, scadenze e spese auto.",
-      "size": 66345,
-      "sha256": "90e11def6946e34c7deb84a4e3756d84fa69c4e7311c1bf1c4256b5201780e2a",
-      "parts": [
-        "apps/manutenzione-auto.apk.b64"
-      ],
-      "file": "manutenzione-auto.apk"
-    },
-    {
-      "name": "MAXLIBR",
-      "pkg": "it.harry.libreria",
-      "version": "2.1",
-      "versionCode": 12,
-      "cat": "Utilità",
-      "emoji": "📚",
-      "desc": "Libreria ebook con scaffale in legno.",
-      "size": 144169,
-      "sha256": "f830500ac6a006031239960abd75fff64f3068a95d3275db4bfb3b1e7a01830e",
-      "parts": [
-        "apps/maxlibr.apk.b64"
-      ],
-      "file": "maxlibr.apk"
-    },
-    {
-      "name": "Maxserch",
-      "pkg": "it.harry.maxserch",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "TV e Video",
-      "emoji": "🔎",
-      "desc": "Contenuti in chiaro, guida e ricerca film/serie.",
-      "size": 66978,
-      "sha256": "d58d628eb6c67b4912f7580fde5c2138423337f9c569f01030a28e272689f01a",
-      "parts": [
-        "apps/maxserch.apk.b64"
-      ],
-      "file": "maxserch.apk"
-    },
-    {
-      "name": "Meteo",
-      "pkg": "it.harry.meteo",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "Utilità",
-      "emoji": "☀️",
-      "desc": "Meteo GPS e ricerca città.",
-      "size": 71148,
-      "sha256": "4eb30788deeb75b4b65a1c5315f7af13c10d68fb185582f42b6ced7f963e2fe4",
-      "parts": [
-        "apps/meteo.apk.b64"
-      ],
-      "file": "meteo.apk"
-    },
-    {
-      "name": "Music Box",
-      "pkg": "it.harry.musica",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "Radio e Musica",
-      "emoji": "🎵",
-      "desc": "Musica locale, radio e playlist.",
-      "size": 99746,
-      "sha256": "8c10d9eb57894e48ad447c9d40fafc0921a600980e002024f5ff4fb161fe5eee",
-      "parts": [
-        "apps/music-box.apk.b64"
-      ],
-      "file": "music-box.apk"
-    },
-    {
-      "name": "NAVMAX",
-      "pkg": "it.harry.navigatore",
-      "version": "1.8",
-      "versionCode": 9,
-      "cat": "Casa e Auto",
-      "emoji": "🧭",
-      "desc": "Navigatore auto a tutto schermo con GPS, POI, limiti e traffico.",
-      "size": 156457,
-      "sha256": "219d3b2eb8af033997e91f20a0ca00bb3f1bf5dd0b977978ef42186503a458c2",
-      "parts": [
-        "apps/navmax.apk.b64"
-      ],
-      "file": "navmax.apk"
-    },
-    {
-      "name": "Note e Promemoria",
-      "pkg": "it.harry.note",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Utilità",
-      "emoji": "📝",
-      "desc": "Note, promemoria e dettatura.",
-      "size": 49961,
-      "sha256": "7e26c64cc99075af21bbae864a374a19054621e5368e9febb65bf3d353070841",
-      "parts": [
-        "apps/note-e-promemoria.apk.b64"
-      ],
-      "file": "note-e-promemoria.apk"
-    },
-    {
-      "name": "Orario di Lavoro",
-      "pkg": "it.harry.orariolavoro",
-      "version": "1.3",
-      "versionCode": 4,
-      "cat": "Lavoro",
-      "emoji": "⏰",
-      "desc": "Ore di lavoro e straordinari.",
-      "size": 62784,
-      "sha256": "2054c52baf8e09c5010d80fb02ca2ab8b852dcb72a4620843b7dbd2afffebe22",
-      "parts": [
-        "apps/orario-di-lavoro.apk.b64"
-      ],
-      "file": "orario-di-lavoro.apk"
-    },
-    {
-      "name": "RADIOMX2",
-      "pkg": "it.harry.radiomax",
-      "version": "2.1",
-      "versionCode": 11,
-      "cat": "Radio e Musica",
-      "emoji": "📻",
-      "desc": "Radio italiane per regione con EPG e karaoke.",
-      "size": 213882,
-      "sha256": "5a0ed170fa156d887acd390a73d7bc4702daf25b1eb02574294c9cc16e12e5b5",
-      "parts": [
-        "apps/radiomx2.apk.b64"
-      ],
-      "file": "radiomx2.apk"
-    },
-    {
-      "name": "SPESA MAX",
-      "pkg": "it.max.spesamax",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Casa e Auto",
-      "emoji": "🛒",
-      "desc": "Lista della spesa con voce, categorie e totale.",
-      "size": 45865,
-      "sha256": "78339c86d0e8b3c06b22e2c1b7a40e0a000f76a788d8b3621876b82651b12873",
-      "parts": [
-        "apps/spesa-max.apk.b64"
-      ],
-      "file": "spesa-max.apk"
-    },
-    {
-      "name": "Stazione Meteo",
-      "pkg": "it.harry.stazionemeteo",
-      "version": "0.1",
-      "versionCode": 26,
-      "cat": "Casa e Auto",
-      "emoji": "🌦",
-      "desc": "Cornice meteo con sveglia, radio, TV ed EPG.",
-      "size": 6999412,
-      "sha256": "bb08d2671bd1a64befe90a1b48bf9b95fe22d90c3add56ecfd0b5b46b187a3a3",
-      "parts": [
-        "apps/stazione-meteo.apk.part1.b64",
-        "apps/stazione-meteo.apk.part2.b64",
-        "apps/stazione-meteo.apk.part3.b64"
-      ],
-      "file": "stazione-meteo.apk"
-    },
-    {
-      "name": "STOREMAX",
-      "pkg": "it.max.storemax",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "Utilità",
-      "emoji": "🏪",
-      "desc": "Lo store personale online delle app di MAX, con link scaricabile anche per le app installate.",
-      "size": 66345,
-      "sha256": "6615576bb38add1600d4debb384a398a5dd5646e71cf577d6c3d2cea5380e658",
-      "parts": [
-        "apps/storemax.apk.b64"
-      ],
-      "file": "storemax.apk"
-    },
-    {
-      "name": "STREAM",
-      "pkg": "it.harry.stream",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "TV e Video",
-      "emoji": "🎬",
-      "desc": "Film e serie legali in stile cinema antico.",
-      "size": 6782346,
-      "sha256": "b83f19f2eeb0417ccd3385c9b8e9d0eba7420566cbd93e0334116330dc22fd2b",
-      "parts": [
-        "apps/stream.apk.part1.b64",
-        "apps/stream.apk.part2.b64",
-        "apps/stream.apk.part3.b64"
-      ],
-      "file": "stream.apk"
-    },
-    {
-      "name": "Tastiera WiFi",
-      "pkg": "it.harry.tastiera",
-      "version": "1.0",
-      "versionCode": 1,
-      "cat": "Utilità",
-      "emoji": "⌨️",
-      "desc": "Tastiera e touchpad per il PC.",
-      "size": 54057,
-      "sha256": "bbb103deeb152a776a9665862cd4a7a07bf076091feaa13a9206494d8798eb66",
-      "parts": [
-        "apps/tastiera-wifi.apk.b64"
-      ],
-      "file": "tastiera-wifi.apk"
-    },
-    {
-      "name": "Telecomando Universale",
-      "pkg": "it.harry.telecomando",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "Casa e Auto",
-      "emoji": "🎛",
-      "desc": "Telecomando Wi-Fi per dispositivi smart.",
-      "size": 62249,
-      "sha256": "8c7bd94b4e0c1b4fee17d4f22f67b5e07e3cf525adb94c75b5cf25b13cf6dcac",
-      "parts": [
-        "apps/telecomando-universale.apk.b64"
-      ],
-      "file": "telecomando-universale.apk"
-    },
-    {
-      "name": "Treno",
-      "pkg": "it.harry.treni",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "Utilità",
-      "emoji": "🚆",
-      "desc": "Orari e prenotazione treni italiani.",
-      "size": 50422,
-      "sha256": "bd1a65dfceb42cbe85d0cf3510b8b718331f8acdf154764f2e064fed6e8ad782",
-      "parts": [
-        "apps/treno.apk.b64"
-      ],
-      "file": "treno.apk"
-    },
-    {
-      "name": "TV ITALIANA",
-      "pkg": "it.harry.tvitaliamax",
-      "version": "1.1",
-      "versionCode": 2,
-      "cat": "TV e Video",
-      "emoji": "📺",
-      "desc": "Canali italiani in chiaro con EPG.",
-      "size": 6770117,
-      "sha256": "6e98374e2603f393253e8bdfcaa46f81f1e9f20c74adf504cc14b1153bd498ee",
-      "parts": [
-        "apps/tv-italiana.apk.part1.b64",
-        "apps/tv-italiana.apk.part2.b64",
-        "apps/tv-italiana.apk.part3.b64"
-      ],
-      "file": "tv-italiana.apk"
-    },
-    {
-      "name": "YOUTUBE MIA",
-      "pkg": "it.harry.youtubemia",
-      "version": "1.2",
-      "versionCode": 3,
-      "cat": "TV e Video",
-      "emoji": "▶️",
-      "desc": "Video con player ufficiale.",
-      "size": 82397,
-      "sha256": "c9ac2a47e264e9d58f1d46fe6125b51ea6e9212f8dc8a65d2706d97beafcf976",
-      "parts": [
-        "apps/youtube-mia.apk.b64"
-      ],
-      "file": "youtube-mia.apk"
-    }
-  ]
+ "store": "STOREMAX",
+ "owner": "MAX",
+ "updated": "2026-12-16T09:49:47.908883+00:00",
+ "apps": [
+  {
+   "name": "Album Foto",
+   "pkg": "it.harry.album",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "Utilità",
+   "emoji": "📷",
+   "desc": "Album foto tipo libro.",
+   "size": 58153,
+   "sha256": "aa4f09f4d8df41b516ed93f1dbffbf929fca596ebb16076eee800bcddacabc35",
+   "parts": [
+    "apps/album-foto.apk.b64"
+   ],
+   "file": "album-foto.apk"
+  },
+  {
+   "name": "ANTIVIRUS MAX",
+   "pkg": "it.max.antivirusmax",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "🛡",
+   "desc": "Scansione app, permessi pericolosi e segnali di rischio.",
+   "size": 41769,
+   "sha256": "9974243048fe6638b11e430d20a7ae4944d61ee4b23909d488c211659ec73ac4",
+   "parts": [
+    "apps/antivirus-max.apk.b64"
+   ],
+   "file": "antivirus-max.apk"
+  },
+  {
+   "name": "AUTOMAX Tablet",
+   "pkg": "it.harry.automax.tablet",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Casa e Auto",
+   "emoji": "🚗",
+   "desc": "Cruscotto tablet con le app del telefono.",
+   "size": 58153,
+   "sha256": "4397c8fe2d01afe09fae684c7309b79e5cf2f55c0cae0ae8363300678fac9078",
+   "parts": [
+    "apps/automax-tablet.apk.b64"
+   ],
+   "file": "automax-tablet.apk"
+  },
+  {
+   "name": "AUTOMAX Telefono",
+   "pkg": "it.harry.automax.phone",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Casa e Auto",
+   "emoji": "📱",
+   "desc": "Trasmette le app del telefono al tablet via Bluetooth.",
+   "size": 50107,
+   "sha256": "0202e8809c6e5375859966143a2528e779c220667a7e9d10c895bfefaa49a5ab",
+   "parts": [
+    "apps/automax-telefono.apk.b64"
+   ],
+   "file": "automax-telefono.apk"
+  },
+  {
+   "name": "Barcode Schede",
+   "pkg": "it.harry.barcodeschede",
+   "version": "1.5",
+   "versionCode": 6,
+   "cat": "Lavoro",
+   "emoji": "🏷",
+   "desc": "Scanner schede con compilazione automatica.",
+   "size": 16995855,
+   "sha256": "abb66285904131aa731f3b14144be3ba55693f3ceac1d358b7976e1e9aef7d8c",
+   "parts": [
+    "apps/barcode-schede.apk.part1.b64",
+    "apps/barcode-schede.apk.part2.b64",
+    "apps/barcode-schede.apk.part3.b64",
+    "apps/barcode-schede.apk.part4.b64",
+    "apps/barcode-schede.apk.part5.b64",
+    "apps/barcode-schede.apk.part6.b64"
+   ],
+   "file": "barcode-schede.apk"
+  },
+  {
+   "name": "BOX2",
+   "pkg": "it.harry.iptvmax.box",
+   "version": "2.0",
+   "versionCode": 11,
+   "cat": "TV e Video",
+   "emoji": "📦",
+   "desc": "Versione Android Box con telecomando e MAC.",
+   "size": 6880722,
+   "sha256": "cc9959f255527b246960cb2bb114d77a66da417275b0f99204223f98b1e5e810",
+   "parts": [
+    "apps/box2.apk.part1.b64",
+    "apps/box2.apk.part2.b64",
+    "apps/box2.apk.part3.b64"
+   ],
+   "file": "box2.apk"
+  },
+  {
+   "name": "BUSTA PAGA",
+   "pkg": "it.harry.bustapaga",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Lavoro",
+   "emoji": "🧾",
+   "desc": "Calcolo busta paga stimata.",
+   "size": 58153,
+   "sha256": "e99323f064ae77f71006758008a7112ce4b4a7c8f989828adef9ceffc7e30392",
+   "parts": [
+    "apps/busta-paga.apk.b64"
+   ],
+   "file": "busta-paga.apk"
+  },
+  {
+   "name": "CALCOLATRICE",
+   "pkg": "it.harry.calcolatrice",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "🧮",
+   "desc": "Calcolatrice completa stile lavagna.",
+   "size": 74537,
+   "sha256": "6c286fc8097daf3acc865936d82e84b05f1fff6d4b22eb23f480a04716eaad5d",
+   "parts": [
+    "apps/calcolatrice.apk.b64"
+   ],
+   "file": "calcolatrice.apk"
+  },
+  {
+   "name": "FEDELTÀ MAX",
+   "pkg": "it.max.fedeltamax",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "👛",
+   "desc": "Tutte le carte fedeltà nel portafoglio pelle, codice grande alla cassa.",
+   "size": 578345,
+   "sha256": "244924707b5896557e146be9a30f5f0f5e9b114620531c61bd55dd71305433f7",
+   "parts": [
+    "apps/fedelta-max.apk.b64"
+   ],
+   "file": "fedelta-max.apk"
+  },
+  {
+   "name": "Film di Totò",
+   "pkg": "it.harry.toto",
+   "version": "1.6",
+   "versionCode": 7,
+   "cat": "TV e Video",
+   "emoji": "🎩",
+   "desc": "Filmografia di Totò.",
+   "size": 86895,
+   "sha256": "6a0c74a1d1d56264d9cd2a0b8ba7037889ccde46167a267907fa3ddb9c1dfad1",
+   "parts": [
+    "apps/film-di-toto.apk.b64"
+   ],
+   "file": "film-di-toto.apk"
+  },
+  {
+   "name": "FLUX MIA",
+   "pkg": "it.harry.fluxmia",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "TV e Video",
+   "emoji": "🍿",
+   "desc": "Vetrina film e serie legali.",
+   "size": 6782346,
+   "sha256": "28dfbc638ec380e02f72f30a1d635530bfe6ca09ba1e596e3d53c62d9544de4d",
+   "parts": [
+    "apps/flux-mia.apk.part1.b64",
+    "apps/flux-mia.apk.part2.b64",
+    "apps/flux-mia.apk.part3.b64"
+   ],
+   "file": "flux-mia.apk"
+  },
+  {
+   "name": "Guida MAX",
+   "pkg": "it.harry.serietv",
+   "version": "2.0",
+   "versionCode": 11,
+   "cat": "TV e Video",
+   "emoji": "🗓",
+   "desc": "Guida TV e serie in uscita in Italia.",
+   "size": 132803,
+   "sha256": "e3e80bf6c98480a13213992dcb689cb953b32daec80acb4185d36fd5dfd07da8",
+   "parts": [
+    "apps/guida-max.apk.b64"
+   ],
+   "file": "guida-max.apk"
+  },
+  {
+   "name": "I MIEI SITI",
+   "pkg": "it.harry.mieisiti",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "🌐",
+   "desc": "I tuoi siti con pulsanti in home.",
+   "size": 54057,
+   "sha256": "13a1f3a9aabfaf58aadf0b29d999c293e94317ed844deaca884a5f325e9c0dad",
+   "parts": [
+    "apps/i-miei-siti.apk.b64"
+   ],
+   "file": "i-miei-siti.apk"
+  },
+  {
+   "name": "IPTV MAX",
+   "pkg": "it.harry.iptvmax",
+   "version": "1.9",
+   "versionCode": 10,
+   "cat": "TV e Video",
+   "emoji": "▶️",
+   "desc": "Player per la tua lista legale, Film e Serie TV.",
+   "size": 6847882,
+   "sha256": "8cc2aab4a639b3af0cdf7690a0f5dc2fca4a46862636ad3d8afa6715abe0d2f9",
+   "parts": [
+    "apps/iptv-max.apk.part1.b64",
+    "apps/iptv-max.apk.part2.b64",
+    "apps/iptv-max.apk.part3.b64"
+   ],
+   "file": "iptv-max.apk"
+  },
+  {
+   "name": "LAVORO MAX",
+   "pkg": "it.max.lavoromax",
+   "version": "1.3",
+   "versionCode": 4,
+   "cat": "Lavoro",
+   "emoji": "🕐",
+   "desc": "Cartellino timbrature, straordinario e sabati.",
+   "size": 62249,
+   "sha256": "1fe57f58cd89cd855cc779b916aced563b0ac5f797b967f028dfa3d6b2ca7bfc",
+   "parts": [
+    "apps/lavoro-max.apk.b64"
+   ],
+   "file": "lavoro-max.apk"
+  },
+  {
+   "name": "Link Player",
+   "pkg": "it.harry.linkplayer",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "TV e Video",
+   "emoji": "🔗",
+   "desc": "Riproduce i tuoi link salvati.",
+   "size": 6753674,
+   "sha256": "5ea41316e71bf64735baf1ec0dff749849c9e5567a419a63408471769b9fe8da",
+   "parts": [
+    "apps/link-player.apk.part1.b64",
+    "apps/link-player.apk.part2.b64",
+    "apps/link-player.apk.part3.b64"
+   ],
+   "file": "link-player.apk"
+  },
+  {
+   "name": "Lista Spesa",
+   "pkg": "it.harry.listaspesa",
+   "version": "1.4",
+   "versionCode": 5,
+   "cat": "Casa e Auto",
+   "emoji": "🛒",
+   "desc": "Lista della spesa con voce.",
+   "size": 104056,
+   "sha256": "6981f320e8c60cf2481d5892e9352bd7b3d51b552d3409362e1f58e77193935a",
+   "parts": [
+    "apps/lista-spesa.apk.b64"
+   ],
+   "file": "lista-spesa.apk"
+  },
+  {
+   "name": "Manutenzione Auto",
+   "pkg": "it.harry.auto",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "Casa e Auto",
+   "emoji": "🔧",
+   "desc": "Interventi, scadenze e spese auto.",
+   "size": 66345,
+   "sha256": "90e11def6946e34c7deb84a4e3756d84fa69c4e7311c1bf1c4256b5201780e2a",
+   "parts": [
+    "apps/manutenzione-auto.apk.b64"
+   ],
+   "file": "manutenzione-auto.apk"
+  },
+  {
+   "name": "MAXLIBR",
+   "pkg": "it.harry.libreria",
+   "version": "2.1",
+   "versionCode": 12,
+   "cat": "Utilità",
+   "emoji": "📚",
+   "desc": "Libreria ebook con scaffale in legno.",
+   "size": 144169,
+   "sha256": "f830500ac6a006031239960abd75fff64f3068a95d3275db4bfb3b1e7a01830e",
+   "parts": [
+    "apps/maxlibr.apk.b64"
+   ],
+   "file": "maxlibr.apk"
+  },
+  {
+   "name": "Maxserch",
+   "pkg": "it.harry.maxserch",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "TV e Video",
+   "emoji": "🔎",
+   "desc": "Contenuti in chiaro, guida e ricerca film/serie.",
+   "size": 66978,
+   "sha256": "d58d628eb6c67b4912f7580fde5c2138423337f9c569f01030a28e272689f01a",
+   "parts": [
+    "apps/maxserch.apk.b64"
+   ],
+   "file": "maxserch.apk"
+  },
+  {
+   "name": "Meteo",
+   "pkg": "it.harry.meteo",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "Utilità",
+   "emoji": "☀️",
+   "desc": "Meteo GPS e ricerca città.",
+   "size": 71148,
+   "sha256": "4eb30788deeb75b4b65a1c5315f7af13c10d68fb185582f42b6ced7f963e2fe4",
+   "parts": [
+    "apps/meteo.apk.b64"
+   ],
+   "file": "meteo.apk"
+  },
+  {
+   "name": "Music Box",
+   "pkg": "it.harry.musica",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "Radio e Musica",
+   "emoji": "🎵",
+   "desc": "Musica locale, radio e playlist.",
+   "size": 99746,
+   "sha256": "8c10d9eb57894e48ad447c9d40fafc0921a600980e002024f5ff4fb161fe5eee",
+   "parts": [
+    "apps/music-box.apk.b64"
+   ],
+   "file": "music-box.apk"
+  },
+  {
+   "name": "NAVMAX",
+   "pkg": "it.harry.navigatore",
+   "version": "1.8",
+   "versionCode": 9,
+   "cat": "Casa e Auto",
+   "emoji": "🧭",
+   "desc": "Navigatore auto a tutto schermo con GPS, POI, limiti e traffico.",
+   "size": 156457,
+   "sha256": "219d3b2eb8af033997e91f20a0ca00bb3f1bf5dd0b977978ef42186503a458c2",
+   "parts": [
+    "apps/navmax.apk.b64"
+   ],
+   "file": "navmax.apk"
+  },
+  {
+   "name": "Note e Promemoria",
+   "pkg": "it.harry.note",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "📝",
+   "desc": "Note, promemoria e dettatura.",
+   "size": 49961,
+   "sha256": "7e26c64cc99075af21bbae864a374a19054621e5368e9febb65bf3d353070841",
+   "parts": [
+    "apps/note-e-promemoria.apk.b64"
+   ],
+   "file": "note-e-promemoria.apk"
+  },
+  {
+   "name": "Orario di Lavoro",
+   "pkg": "it.harry.orariolavoro",
+   "version": "1.3",
+   "versionCode": 4,
+   "cat": "Lavoro",
+   "emoji": "⏰",
+   "desc": "Ore di lavoro e straordinari.",
+   "size": 62784,
+   "sha256": "2054c52baf8e09c5010d80fb02ca2ab8b852dcb72a4620843b7dbd2afffebe22",
+   "parts": [
+    "apps/orario-di-lavoro.apk.b64"
+   ],
+   "file": "orario-di-lavoro.apk"
+  },
+  {
+   "name": "RADIOMX2",
+   "pkg": "it.harry.radiomax",
+   "version": "2.1",
+   "versionCode": 11,
+   "cat": "Radio e Musica",
+   "emoji": "📻",
+   "desc": "Radio italiane per regione con EPG e karaoke.",
+   "size": 213882,
+   "sha256": "5a0ed170fa156d887acd390a73d7bc4702daf25b1eb02574294c9cc16e12e5b5",
+   "parts": [
+    "apps/radiomx2.apk.b64"
+   ],
+   "file": "radiomx2.apk"
+  },
+  {
+   "name": "SPESA MAX",
+   "pkg": "it.max.spesamax",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Casa e Auto",
+   "emoji": "🛒",
+   "desc": "Lista della spesa con voce, categorie e totale.",
+   "size": 45865,
+   "sha256": "78339c86d0e8b3c06b22e2c1b7a40e0a000f76a788d8b3621876b82651b12873",
+   "parts": [
+    "apps/spesa-max.apk.b64"
+   ],
+   "file": "spesa-max.apk"
+  },
+  {
+   "name": "Stazione Meteo",
+   "pkg": "it.harry.stazionemeteo",
+   "version": "0.1",
+   "versionCode": 26,
+   "cat": "Casa e Auto",
+   "emoji": "🌦",
+   "desc": "Cornice meteo con sveglia, radio, TV ed EPG.",
+   "size": 6999412,
+   "sha256": "bb08d2671bd1a64befe90a1b48bf9b95fe22d90c3add56ecfd0b5b46b187a3a3",
+   "parts": [
+    "apps/stazione-meteo.apk.part1.b64",
+    "apps/stazione-meteo.apk.part2.b64",
+    "apps/stazione-meteo.apk.part3.b64"
+   ],
+   "file": "stazione-meteo.apk"
+  },
+  {
+   "name": "STOREMAX",
+   "pkg": "it.max.storemax",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "Utilità",
+   "emoji": "🏪",
+   "desc": "Lo store personale online delle app di MAX, con link scaricabile anche per le app installate.",
+   "size": 66345,
+   "sha256": "6615576bb38add1600d4debb384a398a5dd5646e71cf577d6c3d2cea5380e658",
+   "parts": [
+    "apps/storemax.apk.b64"
+   ],
+   "file": "storemax.apk"
+  },
+  {
+   "name": "STREAM",
+   "pkg": "it.harry.stream",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "TV e Video",
+   "emoji": "🎬",
+   "desc": "Film e serie legali in stile cinema antico.",
+   "size": 6782346,
+   "sha256": "b83f19f2eeb0417ccd3385c9b8e9d0eba7420566cbd93e0334116330dc22fd2b",
+   "parts": [
+    "apps/stream.apk.part1.b64",
+    "apps/stream.apk.part2.b64",
+    "apps/stream.apk.part3.b64"
+   ],
+   "file": "stream.apk"
+  },
+  {
+   "name": "Tastiera WiFi",
+   "pkg": "it.harry.tastiera",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Utilità",
+   "emoji": "⌨️",
+   "desc": "Tastiera e touchpad per il PC.",
+   "size": 54057,
+   "sha256": "bbb103deeb152a776a9665862cd4a7a07bf076091feaa13a9206494d8798eb66",
+   "parts": [
+    "apps/tastiera-wifi.apk.b64"
+   ],
+   "file": "tastiera-wifi.apk"
+  },
+  {
+   "name": "Telecomando Universale",
+   "pkg": "it.harry.telecomando",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "Casa e Auto",
+   "emoji": "🎛",
+   "desc": "Telecomando Wi-Fi per dispositivi smart.",
+   "size": 62249,
+   "sha256": "8c7bd94b4e0c1b4fee17d4f22f67b5e07e3cf525adb94c75b5cf25b13cf6dcac",
+   "parts": [
+    "apps/telecomando-universale.apk.b64"
+   ],
+   "file": "telecomando-universale.apk"
+  },
+  {
+   "name": "Treno",
+   "pkg": "it.harry.treni",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "Utilità",
+   "emoji": "🚆",
+   "desc": "Orari e prenotazione treni italiani.",
+   "size": 50422,
+   "sha256": "bd1a65dfceb42cbe85d0cf3510b8b718331f8acdf154764f2e064fed6e8ad782",
+   "parts": [
+    "apps/treno.apk.b64"
+   ],
+   "file": "treno.apk"
+  },
+  {
+   "name": "TV ITALIANA",
+   "pkg": "it.harry.tvitaliamax",
+   "version": "1.1",
+   "versionCode": 2,
+   "cat": "TV e Video",
+   "emoji": "📺",
+   "desc": "Canali italiani in chiaro con EPG.",
+   "size": 6770117,
+   "sha256": "6e98374e2603f393253e8bdfcaa46f81f1e9f20c74adf504cc14b1153bd498ee",
+   "parts": [
+    "apps/tv-italiana.apk.part1.b64",
+    "apps/tv-italiana.apk.part2.b64",
+    "apps/tv-italiana.apk.part3.b64"
+   ],
+   "file": "tv-italiana.apk"
+  },
+  {
+   "name": "YOUTUBE MIA",
+   "pkg": "it.harry.youtubemia",
+   "version": "1.2",
+   "versionCode": 3,
+   "cat": "TV e Video",
+   "emoji": "▶️",
+   "desc": "Video con player ufficiale.",
+   "size": 82397,
+   "sha256": "c9ac2a47e264e9d58f1d46fe6125b51ea6e9212f8dc8a65d2706d97beafcf976",
+   "parts": [
+    "apps/youtube-mia.apk.b64"
+   ],
+   "file": "youtube-mia.apk"
+  }
+ ]
 }
