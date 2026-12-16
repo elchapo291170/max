@@ -131,15 +131,15 @@
    "file": "calcolatrice.apk"
   },
   {
-   "name": "FEDELTÀ MAX",
+   "name": "FEDELTÀ MAX 3D",
    "pkg": "it.max.fedeltamax",
-   "version": "1.0",
-   "versionCode": 1,
+   "version": "3D",
+   "versionCode": 2,
    "cat": "Utilità",
-   "emoji": "👛",
-   "desc": "Tutte le carte fedeltà nel portafoglio pelle, codice grande alla cassa.",
-   "size": 578345,
-   "sha256": "03c093ddebaecc6d0ed1f2e8bc629937edf6606f35fea4b10550971617cb51cd",
+   "emoji": "🎡",
+   "desc": "Carte fedeltà su ruota 3D trascinabile, scansione barcode o manuale, codice grande alla cassa.",
+   "size": 582441,
+   "sha256": "cd81fc86794be13d4486be0205b9f58c25921a4d10c0f2c095b4dd98d7a80c65",
    "parts": [
     "apps/fedelta-max.apk.b64"
    ],
