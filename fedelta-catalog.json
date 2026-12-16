@@ -7,43 +7,53 @@
    "items": [
     {
      "name": "Enel",
-     "program": "Enel Reward"
+     "program": "Enel Reward",
+     "domain": "enel.it"
     },
     {
      "name": "Lottomatica",
-     "program": ""
+     "program": "",
+     "domain": "lottomatica.it"
     },
     {
      "name": "Mooney",
-     "program": ""
+     "program": "",
+     "domain": "mooney.it"
     },
     {
      "name": "PAYBACK",
-     "program": ""
+     "program": "",
+     "domain": "payback.it"
     },
     {
      "name": "Plenitude",
-     "program": "Eni Plenitude"
+     "program": "Eni Plenitude",
+     "domain": "eniplenitude.com"
     },
     {
      "name": "Poste Italiane",
-     "program": ""
+     "program": "",
+     "domain": "poste.it"
     },
     {
      "name": "Sisal",
-     "program": ""
+     "program": "",
+     "domain": "sisal.it"
     },
     {
      "name": "TIM",
-     "program": "TIM Party"
+     "program": "TIM Party",
+     "domain": "tim.it"
     },
     {
      "name": "Vodafone",
-     "program": "Happy Vodafone"
+     "program": "Happy Vodafone",
+     "domain": "vodafone.it"
     },
     {
      "name": "WindTre",
-     "program": "WindTre Reward"
+     "program": "WindTre Reward",
+     "domain": "windtre.it"
     }
    ]
   },
@@ -56,15 +66,18 @@
     },
     {
      "name": "Arcaplanet",
-     "program": "Arcacard"
+     "program": "Arcacard",
+     "domain": "arcaplanet.it"
     },
     {
      "name": "Isola dei Tesori",
-     "program": ""
+     "program": "",
+     "domain": "isoladeitesori.it"
     },
     {
      "name": "Maxi Zoo",
-     "program": "Maxi Zoo Friends"
+     "program": "Maxi Zoo Friends",
+     "domain": "maxizoo.it"
     },
     {
      "name": "Petmark",
@@ -72,7 +85,8 @@
     },
     {
      "name": "Zooplus",
-     "program": "Punti Zooplus"
+     "program": "Punti Zooplus",
+     "domain": "zooplus.it"
     }
    ]
   },
@@ -81,11 +95,13 @@
    "items": [
     {
      "name": "Bimbo Store",
-     "program": ""
+     "program": "",
+     "domain": "bimbostore.com"
     },
     {
      "name": "Chicco",
-     "program": "Baby Card Chicco"
+     "program": "Baby Card Chicco",
+     "domain": "chicco.it"
     },
     {
      "name": "IDEXE'",
@@ -93,15 +109,18 @@
     },
     {
      "name": "LEGO",
-     "program": "LEGO Insiders"
+     "program": "LEGO Insiders",
+     "domain": "lego.com"
     },
     {
      "name": "Prenatal",
-     "program": ""
+     "program": "",
+     "domain": "prenatal.it"
     },
     {
      "name": "Toys Center",
-     "program": ""
+     "program": "",
+     "domain": "toyscenter.it"
     }
    ]
   },
@@ -110,31 +129,38 @@
    "items": [
     {
      "name": "Acqua & Sapone",
-     "program": "Club Bolle"
+     "program": "Club Bolle",
+     "domain": "acquaesapone.it"
     },
     {
      "name": "Apoteca Natura",
-     "program": ""
+     "program": "",
+     "domain": "apotecanatura.it"
     },
     {
      "name": "BENU Farmacia",
-     "program": ""
+     "program": "",
+     "domain": "benu.it"
     },
     {
      "name": "Bottega Verde",
-     "program": ""
+     "program": "",
+     "domain": "bottegaverde.it"
     },
     {
      "name": "Douglas",
-     "program": "Douglas Beauty Card"
+     "program": "Douglas Beauty Card",
+     "domain": "douglas.it"
     },
     {
      "name": "Dr. Max",
-     "program": ""
+     "program": "",
+     "domain": "drmax.it"
     },
     {
      "name": "Erbolario",
-     "program": ""
+     "program": "",
+     "domain": "erbolario.com"
     },
     {
      "name": "Ethos Profumerie",
@@ -146,55 +172,68 @@
     },
     {
      "name": "KIKO Milano",
-     "program": "KIKO Kisses"
+     "program": "KIKO Kisses",
+     "domain": "kikocosmetics.com"
     },
     {
      "name": "L'Occitane",
-     "program": ""
+     "program": "",
+     "domain": "loccitane.com"
     },
     {
      "name": "La Gardenia",
-     "program": ""
+     "program": "",
+     "domain": "lagardenia.it"
     },
     {
      "name": "Lloyds Farmacia",
-     "program": ""
+     "program": "",
+     "domain": "lloydsfarmacia.it"
     },
     {
      "name": "MAC Cosmetics",
-     "program": "MAC Lover"
+     "program": "MAC Lover",
+     "domain": "maccosmetics.it"
     },
     {
      "name": "Marionnaud",
-     "program": ""
+     "program": "",
+     "domain": "marionnaud.it"
     },
     {
      "name": "Pinalli",
-     "program": ""
+     "program": "",
+     "domain": "pinalli.it"
     },
     {
      "name": "Rituals",
-     "program": "My Rituals"
+     "program": "My Rituals",
+     "domain": "rituals.com"
     },
     {
      "name": "Sephora",
-     "program": "Beauty Pass"
+     "program": "Beauty Pass",
+     "domain": "sephora.it"
     },
     {
      "name": "The Body Shop",
-     "program": "Love Your Body Club"
+     "program": "Love Your Body Club",
+     "domain": "thebodyshop.it"
     },
     {
      "name": "Tigotà",
-     "program": "FideliTí Club"
+     "program": "FideliTí Club",
+     "domain": "tigota.it"
     },
     {
      "name": "WYCON Cosmetics",
-     "program": ""
+     "program": "",
+     "domain": "wyconcosmetics.com"
     },
     {
      "name": "Yves Rocher",
-     "program": ""
+     "program": "",
+     "domain": "yves-rocher.it"
     }
    ]
   },
@@ -203,23 +242,28 @@
    "items": [
     {
      "name": "API",
-     "program": ""
+     "program": "",
+     "domain": "apioil.com"
     },
     {
      "name": "Beyfin",
-     "program": ""
+     "program": "",
+     "domain": "beyfin.it"
     },
     {
      "name": "Eni",
-     "program": "Eni Live"
+     "program": "Eni Live",
+     "domain": "eni.com"
     },
     {
      "name": "Esso",
-     "program": ""
+     "program": "",
+     "domain": "esso.it"
     },
     {
      "name": "IP",
-     "program": "IP Plus"
+     "program": "IP Plus",
+     "domain": "gruppoapi.com"
     },
     {
      "name": "Keropetrol",
@@ -227,19 +271,23 @@
     },
     {
      "name": "Q8",
-     "program": "PAYBACK"
+     "program": "PAYBACK",
+     "domain": "q8.it"
     },
     {
      "name": "Shell",
-     "program": "Shell ClubSmart"
+     "program": "Shell ClubSmart",
+     "domain": "shell.it"
     },
     {
      "name": "Tamoil",
-     "program": ""
+     "program": "",
+     "domain": "tamoil.it"
     },
     {
      "name": "TotalEnergies",
-     "program": ""
+     "program": "",
+     "domain": "totalenergies.it"
     },
     {
      "name": "Vega Carburanti",
@@ -252,79 +300,98 @@
    "items": [
     {
      "name": "Arredissima",
-     "program": ""
+     "program": "",
+     "domain": "arredissima.it"
     },
     {
      "name": "Brico Io",
-     "program": ""
+     "program": "",
+     "domain": "bricoio.it"
     },
     {
      "name": "Bricofer",
-     "program": ""
+     "program": "",
+     "domain": "bricofer.it"
     },
     {
      "name": "Chateau d'Ax",
-     "program": ""
+     "program": "",
+     "domain": "chateaudax.it"
     },
     {
      "name": "Gran Casa",
-     "program": ""
+     "program": "",
+     "domain": "grancasa.it"
     },
     {
      "name": "Happy Casa",
-     "program": ""
+     "program": "",
+     "domain": "happycasa.it"
     },
     {
      "name": "IKEA",
-     "program": "IKEA Family"
+     "program": "IKEA Family",
+     "domain": "ikea.com"
     },
     {
      "name": "JYSK",
-     "program": ""
+     "program": "",
+     "domain": "jysk.it"
     },
     {
      "name": "Kasanova",
-     "program": ""
+     "program": "",
+     "domain": "kasanova.it"
     },
     {
      "name": "Leroy Merlin",
-     "program": "Leroy Merlin Club"
+     "program": "Leroy Merlin Club",
+     "domain": "leroymerlin.it"
     },
     {
      "name": "Maisons du Monde",
-     "program": ""
+     "program": "",
+     "domain": "maisonsdumonde.com"
     },
     {
      "name": "Mondo Convenienza",
-     "program": ""
+     "program": "",
+     "domain": "mondoconv.it"
     },
     {
      "name": "Natuzzi",
-     "program": ""
+     "program": "",
+     "domain": "natuzzi.com"
     },
     {
      "name": "OBI",
-     "program": ""
+     "program": "",
+     "domain": "obi-italia.it"
     },
     {
      "name": "Poltronesofà",
-     "program": ""
+     "program": "",
+     "domain": "poltronesofa.com"
     },
     {
      "name": "Risparmio Casa",
-     "program": "Risparmio Insieme"
+     "program": "Risparmio Insieme",
+     "domain": "risparmiocasa.com"
     },
     {
      "name": "Scavolini",
-     "program": ""
+     "program": "",
+     "domain": "scavolini.com"
     },
     {
      "name": "Self",
-     "program": ""
+     "program": "",
+     "domain": "selfitalia.it"
     },
     {
      "name": "Tecnomat",
-     "program": ""
+     "program": "",
+     "domain": "tecnomat.it"
     }
    ]
   },
@@ -337,15 +404,18 @@
     },
     {
      "name": "Notorious Cinemas",
-     "program": ""
+     "program": "",
+     "domain": "notoriouscinemas.it"
     },
     {
      "name": "The Space Cinema",
-     "program": "The Space Card"
+     "program": "The Space Card",
+     "domain": "thespacecinema.it"
     },
     {
      "name": "UCI Cinemas",
-     "program": "UCI Card"
+     "program": "UCI Card",
+     "domain": "ucicinemas.it"
     }
    ]
   },
@@ -354,35 +424,43 @@
    "items": [
     {
      "name": "Comet",
-     "program": ""
+     "program": "",
+     "domain": "comet.it"
     },
     {
      "name": "Euronics",
-     "program": ""
+     "program": "",
+     "domain": "euronics.it"
     },
     {
      "name": "Expert",
-     "program": ""
+     "program": "",
+     "domain": "expert.it"
     },
     {
      "name": "MediaWorld",
-     "program": "MediaWorld Club"
+     "program": "MediaWorld Club",
+     "domain": "mediaworld.it"
     },
     {
      "name": "Samsung",
-     "program": "Samsung Members"
+     "program": "Samsung Members",
+     "domain": "samsung.com"
     },
     {
      "name": "Trony",
-     "program": ""
+     "program": "",
+     "domain": "trony.it"
     },
     {
      "name": "Unieuro",
-     "program": "Unieuro Club"
+     "program": "Unieuro Club",
+     "domain": "unieuro.it"
     },
     {
      "name": "Xiaomi",
-     "program": "Mi Points"
+     "program": "Mi Points",
+     "domain": "mi.com"
     }
    ]
   },
@@ -391,47 +469,58 @@
    "items": [
     {
      "name": "Bluespirit",
-     "program": ""
+     "program": "",
+     "domain": "bluespirit.com"
     },
     {
      "name": "Breil",
-     "program": ""
+     "program": "",
+     "domain": "breil.com"
     },
     {
      "name": "Brosway",
-     "program": ""
+     "program": "",
+     "domain": "brosway.com"
     },
     {
      "name": "Comete Gioielli",
-     "program": ""
+     "program": "",
+     "domain": "comete.it"
     },
     {
      "name": "Morellato",
-     "program": ""
+     "program": "",
+     "domain": "morellato.com"
     },
     {
      "name": "Nomination",
-     "program": ""
+     "program": "",
+     "domain": "nomination.com"
     },
     {
      "name": "Pandora",
-     "program": "Club Pandora"
+     "program": "Club Pandora",
+     "domain": "pandora.net"
     },
     {
      "name": "Recarlo",
-     "program": ""
+     "program": "",
+     "domain": "recarlo.com"
     },
     {
      "name": "Stroili Oro",
-     "program": ""
+     "program": "",
+     "domain": "stroilioro.com"
     },
     {
      "name": "Swarovski",
-     "program": "Swarovski Club"
+     "program": "Swarovski Club",
+     "domain": "swarovski.com"
     },
     {
      "name": "UnoAErre",
-     "program": ""
+     "program": "",
+     "domain": "unoaerre.it"
     }
    ]
   },
@@ -440,31 +529,38 @@
    "items": [
     {
      "name": "Feltrinelli",
-     "program": "Carta Effe"
+     "program": "Carta Effe",
+     "domain": "lafeltrinelli.it"
     },
     {
      "name": "Giunti al Punto",
-     "program": ""
+     "program": "",
+     "domain": "giunti.it"
     },
     {
      "name": "Hoepli",
-     "program": ""
+     "program": "",
+     "domain": "hoepli.it"
     },
     {
      "name": "Libraccio",
-     "program": ""
+     "program": "",
+     "domain": "libraccio.it"
     },
     {
      "name": "Librerie Coop",
-     "program": ""
+     "program": "",
+     "domain": "librerie.coop"
     },
     {
      "name": "Mondadori",
-     "program": "PAYBACK"
+     "program": "PAYBACK",
+     "domain": "mondadoristore.it"
     },
     {
      "name": "Ubik",
-     "program": ""
+     "program": "",
+     "domain": "ubiklibri.it"
     }
    ]
   },
@@ -473,139 +569,173 @@
    "items": [
     {
      "name": "Accessorize",
-     "program": ""
+     "program": "",
+     "domain": "accessorize.com"
     },
     {
      "name": "adidas",
-     "program": "adiClub"
+     "program": "adiClub",
+     "domain": "adidas.it"
     },
     {
      "name": "AW LAB",
-     "program": ""
+     "program": "",
+     "domain": "aw-lab.com"
     },
     {
      "name": "Bata",
-     "program": "Bata Club"
+     "program": "Bata Club",
+     "domain": "bata.it"
     },
     {
      "name": "Benetton",
-     "program": ""
+     "program": "",
+     "domain": "benetton.com"
     },
     {
      "name": "Bershka",
-     "program": ""
+     "program": "",
+     "domain": "bershka.com"
     },
     {
      "name": "Calzedonia",
-     "program": "Calzedonia Lover"
+     "program": "Calzedonia Lover",
+     "domain": "calzedonia.com"
     },
     {
      "name": "Carpisa",
-     "program": ""
+     "program": "",
+     "domain": "carpisa.it"
     },
     {
      "name": "Coin",
-     "program": "Coincard"
+     "program": "Coincard",
+     "domain": "coin.it"
     },
     {
      "name": "Geox",
-     "program": "Benefeet"
+     "program": "Benefeet",
+     "domain": "geox.com"
     },
     {
      "name": "Goldenpoint",
-     "program": ""
+     "program": "",
+     "domain": "goldenpoint.com"
     },
     {
      "name": "H&M",
-     "program": "H&M Member"
+     "program": "H&M Member",
+     "domain": "hm.com"
     },
     {
      "name": "Intimissimi",
-     "program": "My Intimissimi"
+     "program": "My Intimissimi",
+     "domain": "intimissimi.com"
     },
     {
      "name": "Kiabi",
-     "program": ""
+     "program": "",
+     "domain": "kiabi.it"
     },
     {
      "name": "Liu Jo",
-     "program": ""
+     "program": "",
+     "domain": "liujo.com"
     },
     {
      "name": "Mango",
-     "program": "Mango Likes You"
+     "program": "Mango Likes You",
+     "domain": "mango.com"
     },
     {
      "name": "Massimo Dutti",
-     "program": ""
+     "program": "",
+     "domain": "massimodutti.com"
     },
     {
      "name": "Motivi",
-     "program": ""
+     "program": "",
+     "domain": "motivi.com"
     },
     {
      "name": "New Balance",
-     "program": "myNB"
+     "program": "myNB",
+     "domain": "newbalance.it"
     },
     {
      "name": "Nike",
-     "program": "Nike Membership"
+     "program": "Nike Membership",
+     "domain": "nike.com"
     },
     {
      "name": "Original Marines",
-     "program": ""
+     "program": "",
+     "domain": "originalmarines.com"
     },
     {
      "name": "OVS",
-     "program": "OVSFriends"
+     "program": "OVSFriends",
+     "domain": "ovs.it"
     },
     {
      "name": "Pinko",
-     "program": ""
+     "program": "",
+     "domain": "pinko.com"
     },
     {
      "name": "Pittarosso",
-     "program": ""
+     "program": "",
+     "domain": "pittarosso.com"
     },
     {
      "name": "Pull&Bear",
-     "program": ""
+     "program": "",
+     "domain": "pullandbear.com"
     },
     {
      "name": "Rinascente",
-     "program": "Rinascentecard"
+     "program": "Rinascentecard",
+     "domain": "rinascente.it"
     },
     {
      "name": "Scarpe&Scarpe",
-     "program": ""
+     "program": "",
+     "domain": "scarpe-scarpe.it"
     },
     {
      "name": "Skechers",
-     "program": "Skechers Plus"
+     "program": "Skechers Plus",
+     "domain": "skechers.it"
     },
     {
      "name": "Snipes",
-     "program": ""
+     "program": "",
+     "domain": "snipes.it"
     },
     {
      "name": "Stradivarius",
-     "program": ""
+     "program": "",
+     "domain": "stradivarius.com"
     },
     {
      "name": "Terranova",
-     "program": "WE Card"
+     "program": "WE Card",
+     "domain": "terranovastyle.com"
     },
     {
      "name": "Tezenis",
-     "program": ""
+     "program": "",
+     "domain": "tezenis.com"
     },
     {
      "name": "Yamamay",
-     "program": ""
+     "program": "",
+     "domain": "yamamay.com"
     },
     {
      "name": "Zara",
-     "program": ""
+     "program": "",
+     "domain": "zara.com"
     }
    ]
   },
@@ -614,27 +744,33 @@
    "items": [
     {
      "name": "Fielmann",
-     "program": ""
+     "program": "",
+     "domain": "fielmann.it"
     },
     {
      "name": "GrandVision",
-     "program": "PAYBACK"
+     "program": "PAYBACK",
+     "domain": "grandvision.it"
     },
     {
      "name": "Nau!",
-     "program": ""
+     "program": "",
+     "domain": "nau.it"
     },
     {
      "name": "Ottica Avanzi",
-     "program": ""
+     "program": "",
+     "domain": "avanzi.com"
     },
     {
      "name": "Salmoiraghi & Viganò",
-     "program": ""
+     "program": "",
+     "domain": "salmoiraghievigano.it"
     },
     {
      "name": "Vision Ottica",
-     "program": ""
+     "program": "",
+     "domain": "visionottica.it"
     }
    ]
   },
@@ -643,31 +779,38 @@
    "items": [
     {
      "name": "Alice Pizza",
-     "program": ""
+     "program": "",
+     "domain": "alicepizza.it"
     },
     {
      "name": "Autogrill",
-     "program": "My Autogrill"
+     "program": "My Autogrill",
+     "domain": "autogrill.it"
     },
     {
      "name": "Burger King",
-     "program": ""
+     "program": "",
+     "domain": "burgerking.it"
     },
     {
      "name": "Caffè Vergnano",
-     "program": ""
+     "program": "",
+     "domain": "caffevergnano.com"
     },
     {
      "name": "Domino's Pizza",
-     "program": ""
+     "program": "",
+     "domain": "dominos.it"
     },
     {
      "name": "Fratelli La Bufala",
-     "program": ""
+     "program": "",
+     "domain": "fratellilabufala.com"
     },
     {
      "name": "Grom",
-     "program": ""
+     "program": "",
+     "domain": "grom.it"
     },
     {
      "name": "I Love Poke",
@@ -675,43 +818,53 @@
     },
     {
      "name": "KFC",
-     "program": ""
+     "program": "",
+     "domain": "kfc.it"
     },
     {
      "name": "Lindt",
-     "program": ""
+     "program": "",
+     "domain": "lindt.it"
     },
     {
      "name": "McDonald's",
-     "program": "MyM"
+     "program": "MyM",
+     "domain": "mcdonalds.it"
     },
     {
      "name": "Old Wild West",
-     "program": ""
+     "program": "",
+     "domain": "oldwildwest.it"
     },
     {
      "name": "Poke House",
-     "program": ""
+     "program": "",
+     "domain": "poke-house.com"
     },
     {
      "name": "Roadhouse Grill",
-     "program": ""
+     "program": "",
+     "domain": "roadhouse.it"
     },
     {
      "name": "Rossopomodoro",
-     "program": ""
+     "program": "",
+     "domain": "rossopomodoro.it"
     },
     {
      "name": "Starbucks",
-     "program": "Starbucks Rewards"
+     "program": "Starbucks Rewards",
+     "domain": "starbucks.it"
     },
     {
      "name": "Temakinho",
-     "program": ""
+     "program": "",
+     "domain": "temakinho.com"
     },
     {
      "name": "Venchi",
-     "program": ""
+     "program": "",
+     "domain": "venchi.com"
     }
    ]
   },
@@ -720,39 +873,48 @@
    "items": [
     {
      "name": "Cisalfa Sport",
-     "program": ""
+     "program": "",
+     "domain": "cisalfasport.it"
     },
     {
      "name": "Decathlon",
-     "program": "Carta Decathlon"
+     "program": "Carta Decathlon",
+     "domain": "decathlon.it"
     },
     {
      "name": "DF Sport Specialist",
-     "program": ""
+     "program": "",
+     "domain": "dfsport.it"
     },
     {
      "name": "Foot Locker",
-     "program": "FLX Rewards"
+     "program": "FLX Rewards",
+     "domain": "footlocker.it"
     },
     {
      "name": "Intersport",
-     "program": ""
+     "program": "",
+     "domain": "intersport.it"
     },
     {
      "name": "JD Sports",
-     "program": ""
+     "program": "",
+     "domain": "jdsports.it"
     },
     {
      "name": "Maxi Sport",
-     "program": ""
+     "program": "",
+     "domain": "maxisport.com"
     },
     {
      "name": "Sportler",
-     "program": ""
+     "program": "",
+     "domain": "sportler.com"
     },
     {
      "name": "Universo Sport",
-     "program": ""
+     "program": "",
+     "domain": "universosport.it"
     }
    ]
   },
@@ -761,143 +923,178 @@
    "items": [
     {
      "name": "Alì Supermercati",
-     "program": ""
+     "program": "",
+     "domain": "alisupermercati.it"
     },
     {
      "name": "Basko",
-     "program": ""
+     "program": "",
+     "domain": "basko.it"
     },
     {
      "name": "Bennet",
-     "program": "Bennet Club"
+     "program": "Bennet Club",
+     "domain": "bennet.com"
     },
     {
      "name": "Carrefour",
-     "program": "SpesAmica PAYBACK"
+     "program": "SpesAmica PAYBACK",
+     "domain": "carrefour.it"
     },
     {
      "name": "Conad",
-     "program": "Carta Insieme"
+     "program": "Carta Insieme",
+     "domain": "conad.it"
     },
     {
      "name": "Coop",
-     "program": "Carta Socio Coop"
+     "program": "Carta Socio Coop",
+     "domain": "coop.it"
     },
     {
      "name": "Crai",
-     "program": "Carta Più Crai"
+     "program": "Carta Più Crai",
+     "domain": "crai-supermercati.it"
     },
     {
      "name": "Decò",
-     "program": ""
+     "program": "",
+     "domain": "decogruppo.it"
     },
     {
      "name": "Despar",
-     "program": ""
+     "program": "",
+     "domain": "despar.it"
     },
     {
      "name": "Dok Supermercati",
-     "program": ""
+     "program": "",
+     "domain": "dok-supermercati.it"
     },
     {
      "name": "Ekom",
-     "program": ""
+     "program": "",
+     "domain": "ekom.it"
     },
     {
      "name": "Esselunga",
-     "program": "Fìdaty Card"
+     "program": "Fìdaty Card",
+     "domain": "esselunga.it"
     },
     {
      "name": "Eurospar",
-     "program": ""
+     "program": "",
+     "domain": "despar.it"
     },
     {
      "name": "Eurospin",
-     "program": ""
+     "program": "",
+     "domain": "eurospin.it"
     },
     {
      "name": "Famila",
-     "program": ""
+     "program": "",
+     "domain": "famila.it"
     },
     {
      "name": "Gulliver",
-     "program": ""
+     "program": "",
+     "domain": "gulliver.it"
     },
     {
      "name": "Il Gigante",
-     "program": ""
+     "program": "",
+     "domain": "ilgigante.net"
     },
     {
      "name": "Interspar",
-     "program": ""
+     "program": "",
+     "domain": "despar.it"
     },
     {
      "name": "Iper",
-     "program": "Carta Vantaggi"
+     "program": "Carta Vantaggi",
+     "domain": "iper.it"
     },
     {
      "name": "Iperal",
-     "program": "CartAmica"
+     "program": "CartAmica",
+     "domain": "iperal.it"
     },
     {
      "name": "Lidl",
-     "program": "Lidl Plus"
+     "program": "Lidl Plus",
+     "domain": "lidl.it"
     },
     {
      "name": "MD",
-     "program": "Buona Spesa Card"
+     "program": "Buona Spesa Card",
+     "domain": "mdspa.it"
     },
     {
      "name": "Megamark",
-     "program": ""
+     "program": "",
+     "domain": "megamark.it"
     },
     {
      "name": "NaturaSì",
-     "program": ""
+     "program": "",
+     "domain": "naturasi.it"
     },
     {
      "name": "Pam",
-     "program": "Carta Per Te"
+     "program": "Carta Per Te",
+     "domain": "pampanorama.it"
     },
     {
      "name": "Panorama",
-     "program": ""
+     "program": "",
+     "domain": "pampanorama.it"
     },
     {
      "name": "Penny Market",
-     "program": "PENNYCard"
+     "program": "PENNYCard",
+     "domain": "penny.it"
     },
     {
      "name": "Prix Quality",
-     "program": ""
+     "program": "",
+     "domain": "prixquality.it"
     },
     {
      "name": "Sigma",
-     "program": "Premiaty Sigma Card"
+     "program": "Premiaty Sigma Card",
+     "domain": "supermercatisigma.it"
     },
     {
      "name": "Sole 365",
-     "program": ""
+     "program": "",
+     "domain": "sole365.it"
     },
     {
      "name": "Tigre",
-     "program": ""
+     "program": "",
+     "domain": "tigre.it"
     },
     {
      "name": "Todis",
-     "program": ""
+     "program": "",
+     "domain": "todis.it"
     },
     {
      "name": "Tosano",
-     "program": ""
+     "program": "",
+     "domain": "supertosano.com"
     },
     {
      "name": "Unes",
-     "program": "VG Club"
+     "program": "VG Club",
+     "domain": "unes.it"
     },
     {
      "name": "VéGé",
-     "program": ""
+     "program": "",
+     "domain": "gruppo-vege.it"
     }
    ]
   },
@@ -906,115 +1103,143 @@
    "items": [
     {
      "name": "Accor",
-     "program": "ALL Accor Live Limitless"
+     "program": "ALL Accor Live Limitless",
+     "domain": "accor.com"
     },
     {
      "name": "Air France / KLM",
-     "program": "Flying Blue"
+     "program": "Flying Blue",
+     "domain": "airfrance.it"
     },
     {
      "name": "Avis",
-     "program": "Avis Preferred"
+     "program": "Avis Preferred",
+     "domain": "avis.it"
     },
     {
      "name": "Best Western",
-     "program": "Best Western Rewards"
+     "program": "Best Western Rewards",
+     "domain": "bestwestern.it"
     },
     {
      "name": "Booking.com",
-     "program": "Genius"
+     "program": "Genius",
+     "domain": "booking.com"
     },
     {
      "name": "Costa Crociere",
-     "program": "CostaClub"
+     "program": "CostaClub",
+     "domain": "costacrociere.it"
     },
     {
      "name": "Emirates",
-     "program": "Skywards"
+     "program": "Skywards",
+     "domain": "emirates.com"
     },
     {
      "name": "Europcar",
-     "program": "Europcar Privilege"
+     "program": "Europcar Privilege",
+     "domain": "europcar.it"
     },
     {
      "name": "Expedia",
-     "program": "One Key"
+     "program": "One Key",
+     "domain": "expedia.it"
     },
     {
      "name": "FlixBus",
-     "program": ""
+     "program": "",
+     "domain": "flixbus.it"
     },
     {
      "name": "Hertz",
-     "program": "Hertz Gold Plus Rewards"
+     "program": "Hertz Gold Plus Rewards",
+     "domain": "hertz.it"
     },
     {
      "name": "Hilton",
-     "program": "Hilton Honors"
+     "program": "Hilton Honors",
+     "domain": "hilton.com"
     },
     {
      "name": "Hotels.com",
-     "program": "One Key"
+     "program": "One Key",
+     "domain": "hotels.com"
     },
     {
      "name": "IHG Hotels",
-     "program": "IHG One Rewards"
+     "program": "IHG One Rewards",
+     "domain": "ihg.com"
     },
     {
      "name": "ITA Airways",
-     "program": "Volare"
+     "program": "Volare",
+     "domain": "ita-airways.com"
     },
     {
      "name": "Italo",
-     "program": "Italo Più"
+     "program": "Italo Più",
+     "domain": "italotreno.it"
     },
     {
      "name": "Lufthansa",
-     "program": "Miles & More"
+     "program": "Miles & More",
+     "domain": "lufthansa.com"
     },
     {
      "name": "Marriott",
-     "program": "Marriott Bonvoy"
+     "program": "Marriott Bonvoy",
+     "domain": "marriott.com"
     },
     {
      "name": "Meliá",
-     "program": "MeliáRewards"
+     "program": "MeliáRewards",
+     "domain": "melia.com"
     },
     {
      "name": "MSC Crociere",
-     "program": "MSC Voyagers Club"
+     "program": "MSC Voyagers Club",
+     "domain": "msccrociere.it"
     },
     {
      "name": "NH Hotels",
-     "program": "NH Discovery"
+     "program": "NH Discovery",
+     "domain": "nh-hotels.it"
     },
     {
      "name": "Qatar Airways",
-     "program": "Privilege Club"
+     "program": "Privilege Club",
+     "domain": "qatarairways.com"
     },
     {
      "name": "Radisson",
-     "program": "Radisson Rewards"
+     "program": "Radisson Rewards",
+     "domain": "radissonhotels.com"
     },
     {
      "name": "Sixt",
-     "program": ""
+     "program": "",
+     "domain": "sixt.it"
     },
     {
      "name": "Telepass",
-     "program": ""
+     "program": "",
+     "domain": "telepass.com"
     },
     {
      "name": "Trenitalia",
-     "program": "CartaFRECCIA"
+     "program": "CartaFRECCIA",
+     "domain": "trenitalia.com"
     },
     {
      "name": "Turkish Airlines",
-     "program": "Miles&Smiles"
+     "program": "Miles&Smiles",
+     "domain": "turkishairlines.com"
     },
     {
      "name": "Wyndham",
-     "program": "Wyndham Rewards"
+     "program": "Wyndham Rewards",
+     "domain": "wyndhamhotels.com"
     }
    ]
   }
