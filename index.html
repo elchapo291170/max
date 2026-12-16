@@ -26,7 +26,7 @@ Poi aprilo e conferma l'installazione in Android. Play Protect può chiedere
 </main>
 <script>
 let apps=[];
-async function load(){const r=await fetch('catalog.json');const c=await r.json();apps=c.apps;render('');}
+async function load(){const r=await fetch('catalog.json');const c=await r.json();apps=c.apps;const wanted=new URLSearchParams(location.search).get('app');if(wanted)apps=apps.filter(a=>a.pkg===wanted);render('');}
 function fmt(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.round(n/1024)+' KB';}
 function render(q){
  const g=document.getElementById('grid');g.innerHTML='';

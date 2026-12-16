@@ -411,13 +411,13 @@
   {
    "name": "STOREMAX",
    "pkg": "it.max.storemax",
-   "version": "1.1",
-   "versionCode": 2,
+   "version": "1.2",
+   "versionCode": 3,
    "cat": "Utilità",
    "emoji": "🏪",
-   "desc": "Lo store personale online delle app di MAX.",
-   "size": 62249,
-   "sha256": "1e51e4f287e4f5c3f46da86dd78637e4f138e9e70b0cc900ce388ac50771a7a5",
+   "desc": "Lo store personale online delle app di MAX, con link scaricabile anche per le app installate.",
+   "size": 66345,
+   "sha256": "f6b79e24978796bd3cce6571005e3fbe577378f78f19ce724563d7f598fdf367",
    "parts": [
     "apps/storemax.apk.b64"
    ],
