@@ -131,19 +131,19 @@
    "file": "calcolatrice.apk"
   },
   {
-   "name": "FEDELTÀ MAX 3D.3",
+   "name": "CARTE FEDELTÀ 3D",
    "pkg": "it.max.fedeltamax",
-   "version": "3D.3",
-   "versionCode": 5,
+   "version": "3D",
+   "versionCode": 6,
    "cat": "Utilità",
    "emoji": "🎡",
    "desc": "Carte fedeltà su ruota 3D, catalogo Italia per tipologia a tendina: tocca la tipologia e si aprono i nomi in ordine alfabetico, ricerca e aggiornamento automatico, barcode scanner live, inserimento manuale, codice grande alla cassa.",
    "size": 607017,
-   "sha256": "49a16dacc60d5fb2ebb9ce95ba982780587feb08f37e2931abd76613ac169638",
+   "sha256": "903510851f04bf485bd719946e7b82b7c9ec450c1979022676779e601974ed97",
    "parts": [
-    "apps/fedelta-max.apk.b64"
+    "apps/carte-fedelta.apk.b64"
    ],
-   "file": "fedelta-max.apk"
+   "file": "carte-fedelta.apk"
   },
   {
    "name": "Film di Totò",
