@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-16T09:49:47.908883+00:00",
+ "updated": "2026-12-16T09:50:35.879640+00:00",
  "apps": [
   {
    "name": "Album Foto",
@@ -139,7 +139,7 @@
    "emoji": "👛",
    "desc": "Tutte le carte fedeltà nel portafoglio pelle, codice grande alla cassa.",
    "size": 578345,
-   "sha256": "244924707b5896557e146be9a30f5f0f5e9b114620531c61bd55dd71305433f7",
+   "sha256": "03c093ddebaecc6d0ed1f2e8bc629937edf6606f35fea4b10550971617cb51cd",
    "parts": [
     "apps/fedelta-max.apk.b64"
    ],
