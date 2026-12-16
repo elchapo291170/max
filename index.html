@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOREMAX — Lo store personale delle app di MAX</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;background:#e8f6ff;margin:0;color:#263238}
+header{background:#0d47a1;color:#fff;text-align:center;padding:22px 12px;border-bottom:6px solid #ffd54f}
+header h1{margin:0;font-size:38px}header p{color:#fff176;font-weight:700;margin:6px 0 0}
+main{max-width:980px;margin:auto;padding:16px}
+input{width:100%;box-sizing:border-box;padding:14px;border:2px solid #90caf9;border-radius:12px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:16px}
+.card{background:#fff;border:1px solid #b3e5fc;border-radius:16px;padding:16px}
+.emoji{font-size:42px}.name{font-size:20px;font-weight:800;color:#0d47a1}
+.meta{color:#607d8b;font-size:13px}.desc{margin:8px 0}
+button{background:#00897b;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:700;cursor:pointer;width:100%}
+button:disabled{background:#90a4ae}
+.note{background:#fff8e1;border:1px solid #ffe082;border-radius:12px;padding:12px;margin-top:16px}
+</style></head><body>
+<header><h1>🏪 STOREMAX</h1><p>Lo store personale delle app di MAX</p></header>
+<main>
+<input id="q" type="search" placeholder="🔎 Cerca app…">
+<div class="grid" id="grid"></div>
+<div class="note">Tocca <b>Scarica APK</b>: il file viene ricomposto e scaricato sul telefono.
+Poi aprilo e conferma l'installazione in Android. Play Protect può chiedere
+«Altri dettagli → Installa comunque»: non si può bypassare.</div>
+</main>
+<script>
+let apps=[];
+async function load(){const r=await fetch('catalog.json');const c=await r.json();apps=c.apps;render('');}
+function fmt(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.round(n/1024)+' KB';}
+function render(q){
+ const g=document.getElementById('grid');g.innerHTML='';
+ apps.filter(a=>(a.name+' '+a.desc+' '+a.cat).toLowerCase().includes(q.toLowerCase())).forEach(a=>{
+  const d=document.createElement('div');d.className='card';
+  d.innerHTML=`<div class="emoji">${a.emoji}</div><div class="name">${a.name}</div>
+   <div class="meta">${a.cat} • Versione ${a.version} • ${fmt(a.size)}</div>
+   <div class="desc">${a.desc}</div>`;
+  const b=document.createElement('button');b.textContent='⬇ Scarica APK';
+  b.onclick=()=>download(a,b);d.appendChild(b);g.appendChild(d);});
+ if(!g.children.length)g.innerHTML='<p>Nessuna app trovata.</p>';
+}
+async function download(a,b){
+ b.disabled=true;const old=b.textContent;
+ try{
+  const chunks=[];
+  for(let i=0;i<a.parts.length;i++){
+   b.textContent=`Scarico parte ${i+1} di ${a.parts.length}…`;
+   const t=await (await fetch(a.parts[i])).text();
+   const bin=atob(t.replace(/\s/g,''));
+   const bytes=new Uint8Array(bin.length);
+   for(let j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);
+   chunks.push(bytes);
+  }
+  const blob=new Blob(chunks,{type:'application/vnd.android.package-archive'});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement('a');link.href=url;link.download=a.file;link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  b.textContent='✅ Scaricata — aprila per installare';
+ }catch(e){b.textContent='❌ Download non riuscito, riprova';}
+ setTimeout(()=>{b.disabled=false;b.textContent=old;},4000);
+}
+document.getElementById('q').addEventListener('input',e=>render(e.target.value));
+load().catch(()=>{document.getElementById('grid').innerHTML='<p>Catalogo non raggiungibile.</p>';});
+</script></body></html>
