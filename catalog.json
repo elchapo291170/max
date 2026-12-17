@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-17",
+ "updated": "2026-12-17T10:51:23.552511+00:00",
  "apps": [
   {
    "name": "Album Foto",
@@ -242,19 +242,19 @@
    "file": "link-player.apk"
   },
   {
-   "name": "Lista Spesa",
+   "name": "Lista Spesa 1.7",
    "pkg": "it.harry.listaspesa",
-   "version": "1.6",
-   "versionCode": 7,
+   "version": "1.7",
+   "versionCode": 8,
    "cat": "Casa e Auto",
    "emoji": "🛒",
-   "desc": "Lista della spesa con voce e incolla testo: solo articoli, commenti rimossi, ognuno spuntabile.",
-   "size": 116344,
-   "sha256": "b80562babf143994a3c92e962c9bd46bbd582c7d76a928526cd382cb0e0f4a32",
+   "desc": "Lista della spesa con voce e incolla testo: solo articolo con quantità e unità a fianco, commenti rimossi, ognuno spuntabile.",
+   "size": 124536,
+   "sha256": "4b36c98e66aff76f44b573f408e91be4e95c9c8aeea02232bcd77c8c619228c9",
    "parts": [
     "apps/lista-spesa.apk.b64"
    ],
-   "file": "lista-spesa.apk"
+   "file": "lista-spesa-1.7.apk"
   },
   {
    "name": "Manutenzione Auto",
