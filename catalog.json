@@ -244,13 +244,13 @@
   {
    "name": "Lista Spesa",
    "pkg": "it.harry.listaspesa",
-   "version": "1.5",
-   "versionCode": 6,
+   "version": "1.6",
+   "versionCode": 7,
    "cat": "Casa e Auto",
    "emoji": "🛒",
-   "desc": "Lista della spesa con voce e incolla testo: ogni articolo spuntabile.",
-   "size": 112248,
-   "sha256": "1a3b357676c0c2eb5cbdda5ef37dbdab11a109a3c54fe3a5fd982b8a487e764a",
+   "desc": "Lista della spesa con voce e incolla testo: solo articoli, commenti rimossi, ognuno spuntabile.",
+   "size": 116344,
+   "sha256": "b80562babf143994a3c92e962c9bd46bbd582c7d76a928526cd382cb0e0f4a32",
    "parts": [
     "apps/lista-spesa.apk.b64"
    ],
