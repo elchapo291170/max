@@ -101,21 +101,6 @@
    "file": "box2.apk"
   },
   {
-   "name": "BUSTA PAGA",
-   "pkg": "it.harry.bustapaga",
-   "version": "1.0",
-   "versionCode": 1,
-   "cat": "Lavoro",
-   "emoji": "🧾",
-   "desc": "Calcolo busta paga stimata.",
-   "size": 58153,
-   "sha256": "e99323f064ae77f71006758008a7112ce4b4a7c8f989828adef9ceffc7e30392",
-   "parts": [
-    "apps/busta-paga.apk.b64"
-   ],
-   "file": "busta-paga.apk"
-  },
-  {
    "name": "CALCOLATRICE",
    "pkg": "it.harry.calcolatrice",
    "version": "1.0",
