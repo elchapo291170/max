@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-17T05:12:27Z",
+ "updated": "2026-12-17",
  "apps": [
   {
    "name": "Album Foto",
@@ -360,6 +360,21 @@
     "apps/note-e-promemoria.apk.b64"
    ],
    "file": "note-e-promemoria.apk"
+  },
+  {
+   "name": "Office",
+   "pkg": "it.max.office",
+   "version": "1.0",
+   "versionCode": 1,
+   "cat": "Lavoro",
+   "emoji": "🟧",
+   "desc": "Documenti, fogli con formule, presentazioni, PDF e note. Senza account.",
+   "size": 62249,
+   "sha256": "cf473a7f48e32676311b670035a67a9c02688fc4c5cb1a037e9cc18cdcc0c1f7",
+   "parts": [
+    "apps/office.apk.b64"
+   ],
+   "file": "office.apk"
   },
   {
    "name": "Orario di Lavoro",
