@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-16",
+ "updated": "2026-12-17T05:12:27Z",
  "apps": [
   {
    "name": "Album Foto",
@@ -437,21 +437,6 @@
     "apps/stazione-meteo.apk.part3.b64"
    ],
    "file": "stazione-meteo.apk"
-  },
-  {
-   "name": "STOREMAX",
-   "pkg": "it.max.storemax",
-   "version": "1.2",
-   "versionCode": 3,
-   "cat": "Utilità",
-   "emoji": "🏪",
-   "desc": "Lo store personale online delle app di MAX, con link scaricabile anche per le app installate.",
-   "size": 66345,
-   "sha256": "6615576bb38add1600d4debb384a398a5dd5646e71cf577d6c3d2cea5380e658",
-   "parts": [
-    "apps/storemax.apk.b64"
-   ],
-   "file": "storemax.apk"
   },
   {
    "name": "STREAM",
