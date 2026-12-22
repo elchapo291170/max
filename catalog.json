@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-17T10:56:11Z",
+ "updated": "2026-12-22T12:13:38Z",
  "apps": [
   {
    "name": "Album Foto",
@@ -499,6 +499,29 @@
     "apps/treno.apk.b64"
    ],
    "file": "treno.apk"
+  },
+  {
+   "name": "TV",
+   "pkg": "it.max.tv",
+   "version": "1.4",
+   "versionCode": 5,
+   "cat": "TV e Video",
+   "emoji": "📺",
+   "desc": "Canali italiani in chiaro, EPG forzata a ogni avvio.",
+   "size": 8752653,
+   "sha256": "12dabef5f838c3c65d5c5b65fbca0fb9947dc07b7fa8033e504279ef95a4225a",
+   "parts": [
+    "apps/tv-1.4.apk.part1.b64",
+    "apps/tv-1.4.apk.part2.b64",
+    "apps/tv-1.4.apk.part3.b64",
+    "apps/tv-1.4.apk.part4.b64",
+    "apps/tv-1.4.apk.part5.b64",
+    "apps/tv-1.4.apk.part6.b64",
+    "apps/tv-1.4.apk.part7.b64",
+    "apps/tv-1.4.apk.part8.b64",
+    "apps/tv-1.4.apk.part9.b64"
+   ],
+   "file": "TV-1.4.apk"
   },
   {
    "name": "TV ITALIANA",
