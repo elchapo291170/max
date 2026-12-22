@@ -1,7 +1,7 @@
 {
  "store": "STOREMAX",
  "owner": "MAX",
- "updated": "2026-12-22T12:13:38Z",
+ "updated": "2026-12-22T12:44:32+00:00",
  "apps": [
   {
    "name": "Album Foto",
@@ -503,25 +503,25 @@
   {
    "name": "TV",
    "pkg": "it.max.tv",
-   "version": "1.4",
-   "versionCode": 5,
+   "version": "1.5",
+   "versionCode": 6,
    "cat": "TV e Video",
    "emoji": "📺",
-   "desc": "Canali italiani in chiaro, EPG forzata a ogni avvio.",
-   "size": 8752653,
-   "sha256": "12dabef5f838c3c65d5c5b65fbca0fb9947dc07b7fa8033e504279ef95a4225a",
+   "desc": "Stessi canali ed EPG di TV ITALIANA (336), EPG forzata a ogni avvio.",
+   "size": 8478221,
+   "sha256": "7d80a71deb989ef85a8d8a97763e5e997d5d3b4e3ddd551a8fa305d9efb79e15",
    "parts": [
-    "apps/tv-1.4.apk.part1.b64",
-    "apps/tv-1.4.apk.part2.b64",
-    "apps/tv-1.4.apk.part3.b64",
-    "apps/tv-1.4.apk.part4.b64",
-    "apps/tv-1.4.apk.part5.b64",
-    "apps/tv-1.4.apk.part6.b64",
-    "apps/tv-1.4.apk.part7.b64",
-    "apps/tv-1.4.apk.part8.b64",
-    "apps/tv-1.4.apk.part9.b64"
+    "apps/tv-1.5.apk.part1.b64",
+    "apps/tv-1.5.apk.part2.b64",
+    "apps/tv-1.5.apk.part3.b64",
+    "apps/tv-1.5.apk.part4.b64",
+    "apps/tv-1.5.apk.part5.b64",
+    "apps/tv-1.5.apk.part6.b64",
+    "apps/tv-1.5.apk.part7.b64",
+    "apps/tv-1.5.apk.part8.b64",
+    "apps/tv-1.5.apk.part9.b64"
    ],
-   "file": "TV-1.4.apk"
+   "file": "TV-1.5.apk"
   },
   {
    "name": "TV ITALIANA",
